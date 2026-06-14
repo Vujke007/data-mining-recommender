@@ -1,0 +1,10 @@
+{
+  "data_source": "Generisani demo dataset sličan Instacart podacima",
+  "orders": 450,
+  "products": 51,
+  "association_rules": 500,
+  "avg_basket_size": 5.38,
+  "top_rule_lift": 9.771,
+  "top_rule_confidence": 0.917,
+  "als_pairs": 510
+}

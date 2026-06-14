@@ -1,0 +1,511 @@
+basket_product,recommended_product,als_score
+Jabuke,Pasta za zube,0.6322
+Jabuke,Jagode,0.527
+Jabuke,Integralni hljeb,0.3638
+Jabuke,Mješavina orašastih plodova,0.3574
+Jabuke,Limun,0.3478
+Jabuke,Salsa sos,0.3029
+Jabuke,Mocarela,0.2982
+Jabuke,Tjestenina,0.2966
+Jabuke,Čedar sir,0.291
+Jabuke,Maslinovo ulje,0.2813
+Avokado,Salsa sos,0.7191
+Avokado,Pita hljeb,0.6181
+Avokado,Pasta za zube,0.5833
+Avokado,Sladoled,0.4539
+Avokado,Mljevena junetina,0.4336
+Avokado,Pileća prsa,0.422
+Avokado,Čedar sir,0.3757
+Avokado,Kroasan,0.3731
+Avokado,Jaja,0.3396
+Avokado,Tortilje,0.3371
+Đevreci,Mlijeko,0.6822
+Đevreci,Krem sir,0.679
+Đevreci,Smrznuta pica,0.5692
+Đevreci,Šampon,0.3824
+Đevreci,Ćureća prsa,0.3724
+Đevreci,Ovsene pahuljice,0.3348
+Đevreci,Gazirana voda,0.2781
+Đevreci,Paradajz,0.2393
+Đevreci,Crna čokolada,0.2237
+Đevreci,Tortilje,0.2011
+Banana,Spanać,0.6642
+Banana,Sok od pomorandže,0.6151
+Banana,Dezodorans,0.496
+Banana,Med,0.4657
+Banana,Integralni hljeb,0.4575
+Banana,Jaja,0.4355
+Banana,Grčki jogurt,0.4164
+Banana,Granola,0.3923
+Banana,Kefir,0.3828
+Banana,Pirinač,0.3786
+Borovnice,Proteinski napitak,0.849
+Borovnice,Kikiriki puter,0.6624
+Borovnice,Ovsene pahuljice,0.6072
+Borovnice,Sok od pomorandže,0.5608
+Borovnice,Žitarice,0.4275
+Borovnice,Jagode,0.3835
+Borovnice,Spanać,0.3317
+Borovnice,Sapun,0.3128
+Borovnice,Banana,0.2801
+Borovnice,Čedar sir,0.2626
+Maslac,Integralni hljeb,0.7115
+Maslac,Jaja,0.7
+Maslac,Mješavina orašastih plodova,0.4432
+Maslac,Sapun,0.3383
+Maslac,Krekeri,0.3307
+Maslac,Šampon,0.3287
+Maslac,Mljevena junetina,0.3082
+Maslac,Sladoled,0.2803
+Maslac,Kikiriki puter,0.28
+Maslac,Pita hljeb,0.2699
+Žitarice,Spanać,0.6567
+Žitarice,Dezodorans,0.6413
+Žitarice,Zeleni čaj,0.5425
+Žitarice,Sok od pomorandže,0.5241
+Žitarice,Ćureća prsa,0.5191
+Žitarice,Jagode,0.4677
+Žitarice,Borovnice,0.4275
+Žitarice,Čedar sir,0.3674
+Žitarice,Smrznuto bobičasto voće,0.3207
+Žitarice,Proteinski napitak,0.3183
+Čedar sir,Ćureća prsa,0.6937
+Čedar sir,Tortilje,0.4741
+Čedar sir,Sapun,0.462
+Čedar sir,Avokado,0.3757
+Čedar sir,Pita hljeb,0.3742
+Čedar sir,Salsa sos,0.369
+Čedar sir,Žitarice,0.3674
+Čedar sir,Integralni hljeb,0.3502
+Čedar sir,Smrznuta pica,0.2969
+Čedar sir,Jabuke,0.291
+Pileća prsa,Smrznuto povrće,0.8843
+Pileća prsa,Pasta za zube,0.6133
+Pileća prsa,Kefir,0.5957
+Pileća prsa,Limun,0.5662
+Pileća prsa,Krem sir,0.464
+Pileća prsa,Avokado,0.422
+Pileća prsa,Pirinač,0.3815
+Pileća prsa,Med,0.3341
+Pileća prsa,Mlijeko,0.3022
+Pileća prsa,Salsa sos,0.299
+Kafa,Smrznuto bobičasto voće,0.571
+Kafa,Kroasan,0.4278
+Kafa,Krekeri,0.4168
+Kafa,Maslinovo ulje,0.4059
+Kafa,Krem sir,0.39
+Kafa,Grčki jogurt,0.3111
+Kafa,Smrznuto povrće,0.2832
+Kafa,Pita hljeb,0.2645
+Kafa,Borovnice,0.246
+Kafa,Dezodorans,0.2227
+Krekeri,Smrznuto bobičasto voće,0.5712
+Krekeri,Maslinovo ulje,0.552
+Krekeri,Mješavina orašastih plodova,0.5123
+Krekeri,Zeleni čaj,0.4764
+Krekeri,Kikiriki puter,0.4409
+Krekeri,Kafa,0.4168
+Krekeri,Šampon,0.364
+Krekeri,Grčki jogurt,0.3491
+Krekeri,Limun,0.333
+Krekeri,Maslac,0.3307
+Krem sir,Đevreci,0.679
+Krem sir,Mlijeko,0.5846
+Krem sir,Pileća prsa,0.464
+Krem sir,Kefir,0.4464
+Krem sir,Smrznuta pica,0.3991
+Krem sir,Kafa,0.39
+Krem sir,Smrznuto povrće,0.339
+Krem sir,Žitarice,0.2391
+Krem sir,Ćureća prsa,0.2024
+Krem sir,Proteinski napitak,0.1791
+Kroasan,Mljevena junetina,0.67
+Kroasan,Pita hljeb,0.6179
+Kroasan,Sladoled,0.5277
+Kroasan,Kafa,0.4278
+Kroasan,Grčki jogurt,0.4182
+Kroasan,Pirinač,0.4133
+Kroasan,Smrznuto povrće,0.3865
+Kroasan,Avokado,0.3731
+Kroasan,Sapun,0.3663
+Kroasan,Mocarela,0.3134
+Crna čokolada,Gazirana voda,0.7949
+Crna čokolada,Čips,0.6967
+Crna čokolada,Smrznuta pica,0.6308
+Crna čokolada,Kefir,0.4053
+Crna čokolada,Tjestenina,0.4029
+Crna čokolada,Ovsene pahuljice,0.3929
+Crna čokolada,Spanać,0.3633
+Crna čokolada,Pasta za zube,0.3175
+Crna čokolada,Med,0.3167
+Crna čokolada,Proteinski napitak,0.2614
+Dezodorans,Sok od pomorandže,0.6661
+Dezodorans,Žitarice,0.6413
+Dezodorans,Spanać,0.6407
+Dezodorans,Banana,0.496
+Dezodorans,Smrznuto bobičasto voće,0.4527
+Dezodorans,Kefir,0.3385
+Dezodorans,Tjestenina,0.3294
+Dezodorans,Zeleni čaj,0.285
+Dezodorans,Paradajz,0.2777
+Dezodorans,Čedar sir,0.2616
+Jaja,Maslac,0.7
+Jaja,Mješavina orašastih plodova,0.6902
+Jaja,Integralni hljeb,0.5488
+Jaja,Čips,0.5357
+Jaja,Sok od pomorandže,0.4928
+Jaja,Banana,0.4355
+Jaja,Kefir,0.3703
+Jaja,Jagode,0.3591
+Jaja,Salsa sos,0.3566
+Jaja,Pasta za zube,0.35
+Smrznuto bobičasto voće,Zeleni čaj,0.6833
+Smrznuto bobičasto voće,Maslinovo ulje,0.5851
+Smrznuto bobičasto voće,Krekeri,0.5712
+Smrznuto bobičasto voće,Kafa,0.571
+Smrznuto bobičasto voće,Dezodorans,0.4527
+Smrznuto bobičasto voće,Mocarela,0.3264
+Smrznuto bobičasto voće,Žitarice,0.3207
+Smrznuto bobičasto voće,Šampon,0.288
+Smrznuto bobičasto voće,Tortilje,0.2768
+Smrznuto bobičasto voće,Salsa sos,0.2588
+Smrznuta pica,Crna čokolada,0.6308
+Smrznuta pica,Đevreci,0.5692
+Smrznuta pica,Gazirana voda,0.5615
+Smrznuta pica,Ćureća prsa,0.4584
+Smrznuta pica,Paradajz,0.4539
+Smrznuta pica,Tjestenina,0.4204
+Smrznuta pica,Krem sir,0.3991
+Smrznuta pica,Med,0.3747
+Smrznuta pica,Ovsene pahuljice,0.3373
+Smrznuta pica,Čedar sir,0.2969
+Smrznuto povrće,Pileća prsa,0.8843
+Smrznuto povrće,Limun,0.541
+Smrznuto povrće,Pirinač,0.5117
+Smrznuto povrće,Kefir,0.4577
+Smrznuto povrće,Pasta za zube,0.4532
+Smrznuto povrće,Med,0.4165
+Smrznuto povrće,Kroasan,0.3865
+Smrznuto povrće,Grčki jogurt,0.3689
+Smrznuto povrće,Krem sir,0.339
+Smrznuto povrće,Kafa,0.2832
+Granola,Ćureća prsa,0.6127
+Granola,Zeleni čaj,0.5584
+Granola,Med,0.5044
+Granola,Gazirana voda,0.3952
+Granola,Banana,0.3923
+Granola,Grčki jogurt,0.3449
+Granola,Krekeri,0.3172
+Granola,Tortilje,0.2982
+Granola,Smrznuta pica,0.2753
+Granola,Kefir,0.2594
+Grčki jogurt,Med,0.6647
+Grčki jogurt,Ovsene pahuljice,0.4709
+Grčki jogurt,Kroasan,0.4182
+Grčki jogurt,Banana,0.4164
+Grčki jogurt,Mljevena junetina,0.4063
+Grčki jogurt,Smrznuto povrće,0.3689
+Grčki jogurt,Krekeri,0.3491
+Grčki jogurt,Granola,0.3449
+Grčki jogurt,Pirinač,0.3399
+Grčki jogurt,Kafa,0.3111
+Zeleni čaj,Smrznuto bobičasto voće,0.6833
+Zeleni čaj,Granola,0.5584
+Zeleni čaj,Žitarice,0.5425
+Zeleni čaj,Krekeri,0.4764
+Zeleni čaj,Tortilje,0.4327
+Zeleni čaj,Ćureća prsa,0.4173
+Zeleni čaj,Šampon,0.357
+Zeleni čaj,Limun,0.3287
+Zeleni čaj,Gazirana voda,0.3256
+Zeleni čaj,Dezodorans,0.285
+Mljevena junetina,Pita hljeb,0.8441
+Mljevena junetina,Sladoled,0.822
+Mljevena junetina,Sapun,0.6747
+Mljevena junetina,Kroasan,0.67
+Mljevena junetina,File lososa,0.4993
+Mljevena junetina,Ovsene pahuljice,0.489
+Mljevena junetina,Pirinač,0.454
+Mljevena junetina,Avokado,0.4336
+Mljevena junetina,Grčki jogurt,0.4063
+Mljevena junetina,Mocarela,0.3992
+Med,Grčki jogurt,0.6647
+Med,Granola,0.5044
+Med,Kefir,0.4795
+Med,Banana,0.4657
+Med,Pasta za zube,0.449
+Med,Čips,0.4489
+Med,Smrznuto povrće,0.4165
+Med,Smrznuta pica,0.3747
+Med,Pileća prsa,0.3341
+Med,Crna čokolada,0.3167
+Sladoled,Pita hljeb,0.8438
+Sladoled,Mljevena junetina,0.822
+Sladoled,Kroasan,0.5277
+Sladoled,Avokado,0.4539
+Sladoled,File lososa,0.4134
+Sladoled,Ovsene pahuljice,0.3969
+Sladoled,Sapun,0.3831
+Sladoled,Čips,0.3661
+Sladoled,Mocarela,0.3102
+Sladoled,Integralni hljeb,0.2946
+Kefir,Čips,0.6089
+Kefir,Pileća prsa,0.5957
+Kefir,Spanać,0.5919
+Kefir,Mješavina orašastih plodova,0.5578
+Kefir,Med,0.4795
+Kefir,Smrznuto povrće,0.4577
+Kefir,Krem sir,0.4464
+Kefir,Crna čokolada,0.4053
+Kefir,Limun,0.3849
+Kefir,Banana,0.3828
+Limun,Pirinač,0.6649
+Limun,Spanać,0.5719
+Limun,Pileća prsa,0.5662
+Limun,Smrznuto povrće,0.541
+Limun,Jagode,0.3974
+Limun,Mješavina orašastih plodova,0.3942
+Limun,Kefir,0.3849
+Limun,Salsa sos,0.3756
+Limun,Jabuke,0.3478
+Limun,Krekeri,0.333
+Mlijeko,Đevreci,0.6822
+Mlijeko,Krem sir,0.5846
+Mlijeko,File lososa,0.4085
+Mlijeko,Ćureća prsa,0.3425
+Mlijeko,Pileća prsa,0.3022
+Mlijeko,Jaja,0.2926
+Mlijeko,Banana,0.2832
+Mlijeko,Kefir,0.2815
+Mlijeko,Jagode,0.2532
+Mlijeko,Integralni hljeb,0.2499
+Mocarela,Maslinovo ulje,0.9018
+Mocarela,Tjestenina,0.6715
+Mocarela,Paradajz,0.6557
+Mocarela,Šampon,0.4187
+Mocarela,Mljevena junetina,0.3992
+Mocarela,File lososa,0.3361
+Mocarela,Smrznuto bobičasto voće,0.3264
+Mocarela,Kroasan,0.3134
+Mocarela,Sladoled,0.3102
+Mocarela,Jabuke,0.2982
+Ovsene pahuljice,Kikiriki puter,0.659
+Ovsene pahuljice,Proteinski napitak,0.6568
+Ovsene pahuljice,Borovnice,0.6072
+Ovsene pahuljice,Mljevena junetina,0.489
+Ovsene pahuljice,Grčki jogurt,0.4709
+Ovsene pahuljice,Gazirana voda,0.4381
+Ovsene pahuljice,Sladoled,0.3969
+Ovsene pahuljice,Crna čokolada,0.3929
+Ovsene pahuljice,Sapun,0.3578
+Ovsene pahuljice,Smrznuta pica,0.3373
+Maslinovo ulje,Mocarela,0.9018
+Maslinovo ulje,Smrznuto bobičasto voće,0.5851
+Maslinovo ulje,Krekeri,0.552
+Maslinovo ulje,Tjestenina,0.5326
+Maslinovo ulje,Paradajz,0.4535
+Maslinovo ulje,Šampon,0.446
+Maslinovo ulje,Kafa,0.4059
+Maslinovo ulje,Jabuke,0.2813
+Maslinovo ulje,Maslac,0.2669
+Maslinovo ulje,Zeleni čaj,0.2145
+Sok od pomorandže,Dezodorans,0.6661
+Sok od pomorandže,Banana,0.6151
+Sok od pomorandže,Spanać,0.6077
+Sok od pomorandže,Borovnice,0.5608
+Sok od pomorandže,Žitarice,0.5241
+Sok od pomorandže,Jagode,0.4938
+Sok od pomorandže,Jaja,0.4928
+Sok od pomorandže,Integralni hljeb,0.3977
+Sok od pomorandže,Pita hljeb,0.3833
+Sok od pomorandže,Tjestenina,0.376
+Tjestenina,Paradajz,0.893
+Tjestenina,Mocarela,0.6715
+Tjestenina,Maslinovo ulje,0.5326
+Tjestenina,Smrznuta pica,0.4204
+Tjestenina,Crna čokolada,0.4029
+Tjestenina,Sok od pomorandže,0.376
+Tjestenina,Pasta za zube,0.3537
+Tjestenina,Spanać,0.3534
+Tjestenina,Jagode,0.3448
+Tjestenina,Dezodorans,0.3294
+Kikiriki puter,Proteinski napitak,0.8731
+Kikiriki puter,Borovnice,0.6624
+Kikiriki puter,Ovsene pahuljice,0.659
+Kikiriki puter,Sapun,0.4506
+Kikiriki puter,Krekeri,0.4409
+Kikiriki puter,Maslac,0.28
+Kikiriki puter,Grčki jogurt,0.2523
+Kikiriki puter,Mljevena junetina,0.2414
+Kikiriki puter,Jaja,0.2396
+Kikiriki puter,Gazirana voda,0.2095
+Pita hljeb,Mljevena junetina,0.8441
+Pita hljeb,Sladoled,0.8438
+Pita hljeb,Avokado,0.6181
+Pita hljeb,Kroasan,0.6179
+Pita hljeb,Sapun,0.5868
+Pita hljeb,Sok od pomorandže,0.3833
+Pita hljeb,Čedar sir,0.3742
+Pita hljeb,Paradajz,0.3437
+Pita hljeb,Integralni hljeb,0.3231
+Pita hljeb,Tjestenina,0.321
+Čips,Crna čokolada,0.6967
+Čips,Kefir,0.6089
+Čips,Mješavina orašastih plodova,0.5782
+Čips,Jaja,0.5357
+Čips,Gazirana voda,0.4649
+Čips,Med,0.4489
+Čips,Pasta za zube,0.4226
+Čips,Sladoled,0.3661
+Čips,Spanać,0.3481
+Čips,Banana,0.2304
+Proteinski napitak,Kikiriki puter,0.8731
+Proteinski napitak,Borovnice,0.849
+Proteinski napitak,Ovsene pahuljice,0.6568
+Proteinski napitak,Spanać,0.3375
+Proteinski napitak,Žitarice,0.3183
+Proteinski napitak,Limun,0.3094
+Proteinski napitak,Krekeri,0.2913
+Proteinski napitak,Gazirana voda,0.2702
+Proteinski napitak,Jagode,0.2672
+Proteinski napitak,Crna čokolada,0.2614
+Pirinač,Limun,0.6649
+Pirinač,File lososa,0.6272
+Pirinač,Smrznuto povrće,0.5117
+Pirinač,Mljevena junetina,0.454
+Pirinač,Kroasan,0.4133
+Pirinač,Pileća prsa,0.3815
+Pirinač,Banana,0.3786
+Pirinač,Grčki jogurt,0.3399
+Pirinač,Mocarela,0.2774
+Pirinač,Krekeri,0.2765
+File lososa,Pirinač,0.6272
+File lososa,Sapun,0.5136
+File lososa,Mljevena junetina,0.4993
+File lososa,Sladoled,0.4134
+File lososa,Mlijeko,0.4085
+File lososa,Tortilje,0.3818
+File lososa,Banana,0.3505
+File lososa,Šampon,0.3405
+File lososa,Mocarela,0.3361
+File lososa,Gazirana voda,0.3331
+Salsa sos,Avokado,0.7191
+Salsa sos,Tortilje,0.5823
+Salsa sos,Pasta za zube,0.4625
+Salsa sos,Limun,0.3756
+Salsa sos,Čedar sir,0.369
+Salsa sos,Jaja,0.3566
+Salsa sos,Jabuke,0.3029
+Salsa sos,Pileća prsa,0.299
+Salsa sos,Mješavina orašastih plodova,0.2631
+Salsa sos,Smrznuto bobičasto voće,0.2588
+Šampon,Maslinovo ulje,0.446
+Šampon,Tortilje,0.4408
+Šampon,Mocarela,0.4187
+Šampon,Đevreci,0.3824
+Šampon,Krekeri,0.364
+Šampon,Zeleni čaj,0.357
+Šampon,File lososa,0.3405
+Šampon,Maslac,0.3287
+Šampon,Sapun,0.3111
+Šampon,Smrznuto bobičasto voće,0.288
+Sapun,Mljevena junetina,0.6747
+Sapun,Pita hljeb,0.5868
+Sapun,File lososa,0.5136
+Sapun,Čedar sir,0.462
+Sapun,Kikiriki puter,0.4506
+Sapun,Tortilje,0.4155
+Sapun,Sladoled,0.3831
+Sapun,Kroasan,0.3663
+Sapun,Ovsene pahuljice,0.3578
+Sapun,Maslac,0.3383
+Gazirana voda,Crna čokolada,0.7949
+Gazirana voda,Smrznuta pica,0.5615
+Gazirana voda,Tortilje,0.4767
+Gazirana voda,Čips,0.4649
+Gazirana voda,Ovsene pahuljice,0.4381
+Gazirana voda,Granola,0.3952
+Gazirana voda,Ćureća prsa,0.3409
+Gazirana voda,File lososa,0.3331
+Gazirana voda,Zeleni čaj,0.3256
+Gazirana voda,Đevreci,0.2781
+Spanać,Banana,0.6642
+Spanać,Žitarice,0.6567
+Spanać,Dezodorans,0.6407
+Spanać,Sok od pomorandže,0.6077
+Spanać,Kefir,0.5919
+Spanać,Limun,0.5719
+Spanać,Jagode,0.5501
+Spanać,Crna čokolada,0.3633
+Spanać,Tjestenina,0.3534
+Spanać,Čips,0.3481
+Jagode,Spanać,0.5501
+Jagode,Jabuke,0.527
+Jagode,Sok od pomorandže,0.4938
+Jagode,Žitarice,0.4677
+Jagode,Pasta za zube,0.4291
+Jagode,Paradajz,0.4094
+Jagode,Limun,0.3974
+Jagode,Integralni hljeb,0.3838
+Jagode,Borovnice,0.3835
+Jagode,Jaja,0.3591
+Paradajz,Tjestenina,0.893
+Paradajz,Mocarela,0.6557
+Paradajz,Smrznuta pica,0.4539
+Paradajz,Maslinovo ulje,0.4535
+Paradajz,Jagode,0.4094
+Paradajz,Pita hljeb,0.3437
+Paradajz,Sok od pomorandže,0.3082
+Paradajz,Dezodorans,0.2777
+Paradajz,Mljevena junetina,0.2762
+Paradajz,Spanać,0.2673
+Pasta za zube,Jabuke,0.6322
+Pasta za zube,Pileća prsa,0.6133
+Pasta za zube,Avokado,0.5833
+Pasta za zube,Mješavina orašastih plodova,0.5545
+Pasta za zube,Salsa sos,0.4625
+Pasta za zube,Smrznuto povrće,0.4532
+Pasta za zube,Med,0.449
+Pasta za zube,Jagode,0.4291
+Pasta za zube,Čips,0.4226
+Pasta za zube,Kefir,0.3614
+Tortilje,Salsa sos,0.5823
+Tortilje,Gazirana voda,0.4767
+Tortilje,Čedar sir,0.4741
+Tortilje,Ćureća prsa,0.4519
+Tortilje,Šampon,0.4408
+Tortilje,Zeleni čaj,0.4327
+Tortilje,Sapun,0.4155
+Tortilje,File lososa,0.3818
+Tortilje,Avokado,0.3371
+Tortilje,Granola,0.2982
+Mješavina orašastih plodova,Jaja,0.6902
+Mješavina orašastih plodova,Čips,0.5782
+Mješavina orašastih plodova,Kefir,0.5578
+Mješavina orašastih plodova,Pasta za zube,0.5545
+Mješavina orašastih plodova,Krekeri,0.5123
+Mješavina orašastih plodova,Maslac,0.4432
+Mješavina orašastih plodova,Limun,0.3942
+Mješavina orašastih plodova,Jabuke,0.3574
+Mješavina orašastih plodova,Pileća prsa,0.2834
+Mješavina orašastih plodova,Jagode,0.2675
+Ćureća prsa,Čedar sir,0.6937
+Ćureća prsa,Granola,0.6127
+Ćureća prsa,Žitarice,0.5191
+Ćureća prsa,Smrznuta pica,0.4584
+Ćureća prsa,Tortilje,0.4519
+Ćureća prsa,Zeleni čaj,0.4173
+Ćureća prsa,Đevreci,0.3724
+Ćureća prsa,Banana,0.3519
+Ćureća prsa,Mlijeko,0.3425
+Ćureća prsa,Gazirana voda,0.3409
+Integralni hljeb,Maslac,0.7115
+Integralni hljeb,Jaja,0.5488
+Integralni hljeb,Banana,0.4575
+Integralni hljeb,Sok od pomorandže,0.3977
+Integralni hljeb,Jagode,0.3838
+Integralni hljeb,Jabuke,0.3638
+Integralni hljeb,Čedar sir,0.3502
+Integralni hljeb,Pita hljeb,0.3231
+Integralni hljeb,Ćureća prsa,0.3072
+Integralni hljeb,Sladoled,0.2946

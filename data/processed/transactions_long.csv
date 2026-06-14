@@ -1,0 +1,2420 @@
+order_id,product_name,product_id,department
+1,Jabuke,5,Voće i povrće
+1,Integralni hljeb,17,Pekara
+1,Mlijeko,9,Mliječni proizvodi
+1,Mocarela,15,Mliječni proizvodi
+1,Maslac,12,Mliječni proizvodi
+1,Jaja,13,Mliječni proizvodi
+2,Limun,8,Voće i povrće
+2,Mješavina orašastih plodova,45,Grickalice
+2,File lososa,42,Meso i riba
+2,Pirinač,22,Ostava
+2,Spanać,7,Voće i povrće
+3,Mlijeko,9,Mliječni proizvodi
+3,Čips,43,Grickalice
+3,Gazirana voda,32,Pića
+3,Jaja,13,Mliječni proizvodi
+4,Kikiriki puter,25,Ostava
+4,Borovnice,3,Voće i povrće
+4,Proteinski napitak,34,Pića
+5,Crna čokolada,44,Grickalice
+5,Mješavina orašastih plodova,45,Grickalice
+5,Kafa,30,Pića
+6,Mlijeko,9,Mliječni proizvodi
+6,Integralni hljeb,17,Pekara
+6,Jaja,13,Mliječni proizvodi
+6,Maslac,12,Mliječni proizvodi
+7,Integralni hljeb,17,Pekara
+7,Mlijeko,9,Mliječni proizvodi
+7,Grčki jogurt,10,Mliječni proizvodi
+7,Mocarela,15,Mliječni proizvodi
+7,Maslinovo ulje,24,Ostava
+8,Paradajz,6,Voće i povrće
+8,Maslinovo ulje,24,Ostava
+8,Kafa,30,Pića
+9,Mlijeko,9,Mliječni proizvodi
+9,Integralni hljeb,17,Pekara
+9,Jaja,13,Mliječni proizvodi
+9,Maslac,12,Mliječni proizvodi
+10,Banana,1,Voće i povrće
+10,Integralni hljeb,17,Pekara
+10,Zeleni čaj,33,Pića
+10,Mlijeko,9,Mliječni proizvodi
+10,Šampon,49,Lična higijena
+10,Maslac,12,Mliječni proizvodi
+10,Jaja,13,Mliječni proizvodi
+11,Pita hljeb,21,Pekara
+11,Banana,1,Voće i povrće
+11,Mlijeko,9,Mliječni proizvodi
+11,Kafa,30,Pića
+11,Pileća prsa,39,Meso i riba
+11,Đevreci,18,Pekara
+11,Gazirana voda,32,Pića
+12,Banana,1,Voće i povrće
+12,Grčki jogurt,10,Mliječni proizvodi
+12,Kafa,30,Pića
+13,Limun,8,Voće i povrće
+13,Pirinač,22,Ostava
+13,Spanać,7,Voće i povrće
+13,Krekeri,46,Grickalice
+14,Banana,1,Voće i povrće
+14,Jabuke,5,Voće i povrće
+14,Kafa,30,Pića
+14,Mocarela,15,Mliječni proizvodi
+14,Pileća prsa,39,Meso i riba
+14,Smrznuto povrće,38,Smrznuto
+14,Pirinač,22,Ostava
+14,Krekeri,46,Grickalice
+14,Jaja,13,Mliječni proizvodi
+15,Banana,1,Voće i povrće
+15,Med,27,Ostava
+15,Sladoled,37,Smrznuto
+15,Kafa,30,Pića
+15,Dezodorans,51,Lična higijena
+15,Sok od pomorandže,31,Pića
+15,Kefir,16,Mliječni proizvodi
+16,Kikiriki puter,25,Ostava
+16,Ovsene pahuljice,29,Ostava
+16,Proteinski napitak,34,Pića
+17,Banana,1,Voće i povrće
+17,Grčki jogurt,10,Mliječni proizvodi
+17,Med,27,Ostava
+18,Mlijeko,9,Mliječni proizvodi
+18,Kikiriki puter,25,Ostava
+18,Krem sir,14,Mliječni proizvodi
+18,Gazirana voda,32,Pića
+18,Sok od pomorandže,31,Pića
+18,Proteinski napitak,34,Pića
+18,Jaja,13,Mliječni proizvodi
+19,Crna čokolada,44,Grickalice
+19,Grčki jogurt,10,Mliječni proizvodi
+19,Gazirana voda,32,Pića
+19,Čips,43,Grickalice
+19,Krekeri,46,Grickalice
+20,Tjestenina,23,Ostava
+20,Mlijeko,9,Mliječni proizvodi
+20,Mocarela,15,Mliječni proizvodi
+20,Avokado,4,Voće i povrće
+20,Maslinovo ulje,24,Ostava
+21,Limun,8,Voće i povrće
+21,Paradajz,6,Voće i povrće
+21,Med,27,Ostava
+21,Mlijeko,9,Mliječni proizvodi
+21,Smrznuto povrće,38,Smrznuto
+21,File lososa,42,Meso i riba
+21,Pirinač,22,Ostava
+21,Čips,43,Grickalice
+21,Spanać,7,Voće i povrće
+22,Jabuke,5,Voće i povrće
+22,Čedar sir,11,Mliječni proizvodi
+22,Ćureća prsa,41,Meso i riba
+23,Banana,1,Voće i povrće
+23,Čedar sir,11,Mliječni proizvodi
+23,Tortilje,19,Pekara
+23,Med,27,Ostava
+24,Kikiriki puter,25,Ostava
+24,Ovsene pahuljice,29,Ostava
+24,Integralni hljeb,17,Pekara
+24,Mlijeko,9,Mliječni proizvodi
+25,Paradajz,6,Voće i povrće
+25,Avokado,4,Voće i povrće
+25,Jaja,13,Mliječni proizvodi
+25,Maslac,12,Mliječni proizvodi
+26,Limun,8,Voće i povrće
+26,Banana,1,Voće i povrće
+26,Jabuke,5,Voće i povrće
+26,Crna čokolada,44,Grickalice
+26,Mješavina orašastih plodova,45,Grickalice
+26,Čips,43,Grickalice
+26,Jaja,13,Mliječni proizvodi
+27,Banana,1,Voće i povrće
+27,Crna čokolada,44,Grickalice
+27,Kafa,30,Pića
+27,Krem sir,14,Mliječni proizvodi
+27,Đevreci,18,Pekara
+28,Tjestenina,23,Ostava
+28,Jabuke,5,Voće i povrće
+28,Paradajz,6,Voće i povrće
+28,Med,27,Ostava
+28,Mocarela,15,Mliječni proizvodi
+29,Borovnice,3,Voće i povrće
+29,Banana,1,Voće i povrće
+29,Med,27,Ostava
+29,Kafa,30,Pića
+29,Mocarela,15,Mliječni proizvodi
+29,Sok od pomorandže,31,Pića
+30,Paradajz,6,Voće i povrće
+30,Tjestenina,23,Ostava
+30,Mlijeko,9,Mliječni proizvodi
+30,Mocarela,15,Mliječni proizvodi
+30,File lososa,42,Meso i riba
+31,File lososa,42,Meso i riba
+31,Banana,1,Voće i povrće
+31,Limun,8,Voće i povrće
+31,Jaja,13,Mliječni proizvodi
+32,Jabuke,5,Voće i povrće
+32,Integralni hljeb,17,Pekara
+32,Čedar sir,11,Mliječni proizvodi
+32,Ćureća prsa,41,Meso i riba
+33,Limun,8,Voće i povrće
+33,Čips,43,Grickalice
+33,Spanać,7,Voće i povrće
+33,Jaja,13,Mliječni proizvodi
+34,Limun,8,Voće i povrće
+34,Mljevena junetina,40,Meso i riba
+34,Pileća prsa,39,Meso i riba
+34,Smrznuto povrće,38,Smrznuto
+34,Pirinač,22,Ostava
+35,Jabuke,5,Voće i povrće
+35,Integralni hljeb,17,Pekara
+35,Ćureća prsa,41,Meso i riba
+35,Čedar sir,11,Mliječni proizvodi
+35,Zeleni čaj,33,Pića
+36,Kikiriki puter,25,Ostava
+36,Crna čokolada,44,Grickalice
+36,Kafa,30,Pića
+36,Proteinski napitak,34,Pića
+37,Limun,8,Voće i povrće
+37,Pileća prsa,39,Meso i riba
+37,Smrznuto povrće,38,Smrznuto
+37,Pirinač,22,Ostava
+37,Krekeri,46,Grickalice
+37,Jaja,13,Mliječni proizvodi
+38,Banana,1,Voće i povrće
+38,Crna čokolada,44,Grickalice
+38,Kafa,30,Pića
+38,Gazirana voda,32,Pića
+38,Mješavina orašastih plodova,45,Grickalice
+38,Čips,43,Grickalice
+39,Banana,1,Voće i povrće
+39,Mljevena junetina,40,Meso i riba
+39,Salsa sos,47,Grickalice
+39,File lososa,42,Meso i riba
+39,Pirinač,22,Ostava
+39,Spanać,7,Voće i povrće
+39,Zeleni čaj,33,Pića
+40,Ćureća prsa,41,Meso i riba
+40,Đevreci,18,Pekara
+40,Gazirana voda,32,Pića
+40,Čips,43,Grickalice
+40,Kefir,16,Mliječni proizvodi
+41,Borovnice,3,Voće i povrće
+41,Mlijeko,9,Mliječni proizvodi
+41,Ovsene pahuljice,29,Ostava
+41,Kikiriki puter,25,Ostava
+41,Proteinski napitak,34,Pića
+42,Banana,1,Voće i povrće
+42,Tjestenina,23,Ostava
+42,Crna čokolada,44,Grickalice
+42,Kikiriki puter,25,Ostava
+42,Sok od pomorandže,31,Pića
+42,Gazirana voda,32,Pića
+42,Čips,43,Grickalice
+43,Kikiriki puter,25,Ostava
+43,Limun,8,Voće i povrće
+43,Jagode,2,Voće i povrće
+43,Gazirana voda,32,Pića
+44,Tortilje,19,Pekara
+44,Čedar sir,11,Mliječni proizvodi
+45,Paradajz,6,Voće i povrće
+45,Integralni hljeb,17,Pekara
+45,Mlijeko,9,Mliječni proizvodi
+45,Sok od pomorandže,31,Pića
+45,Maslac,12,Mliječni proizvodi
+45,Jaja,13,Mliječni proizvodi
+46,Banana,1,Voće i povrće
+46,Med,27,Ostava
+46,Grčki jogurt,10,Mliječni proizvodi
+46,Kafa,30,Pića
+46,Jaja,13,Mliječni proizvodi
+47,Jabuke,5,Voće i povrće
+47,Integralni hljeb,17,Pekara
+47,Ćureća prsa,41,Meso i riba
+47,Čedar sir,11,Mliječni proizvodi
+47,Kafa,30,Pića
+48,Jabuke,5,Voće i povrće
+48,Mlijeko,9,Mliječni proizvodi
+48,Krem sir,14,Mliječni proizvodi
+48,Đevreci,18,Pekara
+48,Spanać,7,Voće i povrće
+49,Pirinač,22,Ostava
+49,Banana,1,Voće i povrće
+49,Smrznuto povrće,38,Smrznuto
+49,Med,27,Ostava
+50,Borovnice,3,Voće i povrće
+50,Žitarice,28,Ostava
+50,Kafa,30,Pića
+50,Kikiriki puter,25,Ostava
+50,Sok od pomorandže,31,Pića
+50,Sapun,50,Lična higijena
+51,Jabuke,5,Voće i povrće
+51,Ćureća prsa,41,Meso i riba
+52,Kikiriki puter,25,Ostava
+52,Jabuke,5,Voće i povrće
+52,Ovsene pahuljice,29,Ostava
+52,Paradajz,6,Voće i povrće
+53,Tjestenina,23,Ostava
+53,Paradajz,6,Voće i povrće
+53,Kafa,30,Pića
+53,Kroasan,20,Pekara
+53,Maslinovo ulje,24,Ostava
+54,Pita hljeb,21,Pekara
+54,Integralni hljeb,17,Pekara
+54,Čedar sir,11,Mliječni proizvodi
+54,Ćureća prsa,41,Meso i riba
+55,Jaja,13,Mliječni proizvodi
+55,Maslac,12,Mliječni proizvodi
+56,Tjestenina,23,Ostava
+56,Banana,1,Voće i povrće
+56,Paradajz,6,Voće i povrće
+56,Mlijeko,9,Mliječni proizvodi
+56,Sladoled,37,Smrznuto
+56,Mocarela,15,Mliječni proizvodi
+56,Spanać,7,Voće i povrće
+56,Maslinovo ulje,24,Ostava
+56,Jaja,13,Mliječni proizvodi
+57,Limun,8,Voće i povrće
+57,Jabuke,5,Voće i povrće
+57,Pileća prsa,39,Meso i riba
+57,Smrznuto povrće,38,Smrznuto
+57,Pirinač,22,Ostava
+58,Banana,1,Voće i povrće
+58,Mlijeko,9,Mliječni proizvodi
+58,Ovsene pahuljice,29,Ostava
+58,Kafa,30,Pića
+58,Kikiriki puter,25,Ostava
+58,Kroasan,20,Pekara
+58,Đevreci,18,Pekara
+59,Jabuke,5,Voće i povrće
+59,Čedar sir,11,Mliječni proizvodi
+59,Integralni hljeb,17,Pekara
+59,Kefir,16,Mliječni proizvodi
+60,Mlijeko,9,Mliječni proizvodi
+60,Krem sir,14,Mliječni proizvodi
+60,Đevreci,18,Pekara
+60,Kafa,30,Pića
+61,Jabuke,5,Voće i povrće
+61,Maslinovo ulje,24,Ostava
+61,Mocarela,15,Mliječni proizvodi
+62,Banana,1,Voće i povrće
+62,Paradajz,6,Voće i povrće
+62,Med,27,Ostava
+62,Mlijeko,9,Mliječni proizvodi
+62,Ovsene pahuljice,29,Ostava
+62,Grčki jogurt,10,Mliječni proizvodi
+62,Smrznuta pica,35,Smrznuto
+62,Gazirana voda,32,Pića
+63,Borovnice,3,Voće i povrće
+63,Banana,1,Voće i povrće
+63,Jabuke,5,Voće i povrće
+63,Integralni hljeb,17,Pekara
+63,Ćureća prsa,41,Meso i riba
+63,Sladoled,37,Smrznuto
+63,Čedar sir,11,Mliječni proizvodi
+64,Pita hljeb,21,Pekara
+64,Mlijeko,9,Mliječni proizvodi
+64,Kafa,30,Pića
+64,Krem sir,14,Mliječni proizvodi
+64,Čips,43,Grickalice
+65,Limun,8,Voće i povrće
+65,Integralni hljeb,17,Pekara
+65,Sapun,50,Lična higijena
+65,Maslac,12,Mliječni proizvodi
+65,Jaja,13,Mliječni proizvodi
+66,Ćureća prsa,41,Meso i riba
+66,Crna čokolada,44,Grickalice
+66,Ovsene pahuljice,29,Ostava
+66,Šampon,49,Lična higijena
+66,Jaja,13,Mliječni proizvodi
+67,Banana,1,Voće i povrće
+67,Med,27,Ostava
+67,Mlijeko,9,Mliječni proizvodi
+67,Grčki jogurt,10,Mliječni proizvodi
+67,Kroasan,20,Pekara
+68,Limun,8,Voće i povrće
+68,Banana,1,Voće i povrće
+68,Kafa,30,Pića
+68,File lososa,42,Meso i riba
+68,Spanać,7,Voće i povrće
+68,Krekeri,46,Grickalice
+68,Zeleni čaj,33,Pića
+69,Limun,8,Voće i povrće
+69,Banana,1,Voće i povrće
+69,Jabuke,5,Voće i povrće
+69,Pileća prsa,39,Meso i riba
+69,Smrznuto povrće,38,Smrznuto
+69,Pirinač,22,Ostava
+70,Mlijeko,9,Mliječni proizvodi
+70,Ovsene pahuljice,29,Ostava
+70,Grčki jogurt,10,Mliječni proizvodi
+70,Smrznuta pica,35,Smrznuto
+70,Smrznuto povrće,38,Smrznuto
+71,Pita hljeb,21,Pekara
+71,Borovnice,3,Voće i povrće
+71,Pasta za zube,48,Lična higijena
+71,Ovsene pahuljice,29,Ostava
+71,Kikiriki puter,25,Ostava
+71,Proteinski napitak,34,Pića
+72,Borovnice,3,Voće i povrće
+72,Ovsene pahuljice,29,Ostava
+72,Kafa,30,Pića
+72,Kikiriki puter,25,Ostava
+72,Proteinski napitak,34,Pića
+72,Pirinač,22,Ostava
+72,Spanać,7,Voće i povrće
+73,Limun,8,Voće i povrće
+73,Paradajz,6,Voće i povrće
+73,Mlijeko,9,Mliječni proizvodi
+73,File lososa,42,Meso i riba
+73,Pirinač,22,Ostava
+73,Spanać,7,Voće i povrće
+74,Limun,8,Voće i povrće
+74,Mlijeko,9,Mliječni proizvodi
+74,Pasta za zube,48,Lična higijena
+74,File lososa,42,Meso i riba
+74,Spanać,7,Voće i povrće
+74,Jaja,13,Mliječni proizvodi
+75,Tjestenina,23,Ostava
+75,Integralni hljeb,17,Pekara
+75,Mlijeko,9,Mliječni proizvodi
+75,Kafa,30,Pića
+75,Maslinovo ulje,24,Ostava
+75,Jaja,13,Mliječni proizvodi
+76,Mlijeko,9,Mliječni proizvodi
+76,Crna čokolada,44,Grickalice
+76,Gazirana voda,32,Pića
+76,Čips,43,Grickalice
+76,Jaja,13,Mliječni proizvodi
+77,Banana,1,Voće i povrće
+77,Jabuke,5,Voće i povrće
+77,Integralni hljeb,17,Pekara
+77,Ćureća prsa,41,Meso i riba
+77,Tjestenina,23,Ostava
+77,Čedar sir,11,Mliječni proizvodi
+77,Smrznuto povrće,38,Smrznuto
+77,Kroasan,20,Pekara
+78,Crna čokolada,44,Grickalice
+78,Tortilje,19,Pekara
+78,Mješavina orašastih plodova,45,Grickalice
+78,Gazirana voda,32,Pića
+78,Čips,43,Grickalice
+78,Jaja,13,Mliječni proizvodi
+79,Granola,26,Ostava
+79,Med,27,Ostava
+79,Grčki jogurt,10,Mliječni proizvodi
+79,Mocarela,15,Mliječni proizvodi
+79,Sapun,50,Lična higijena
+79,Jaja,13,Mliječni proizvodi
+80,Jabuke,5,Voće i povrće
+80,Čedar sir,11,Mliječni proizvodi
+80,Integralni hljeb,17,Pekara
+80,Kafa,30,Pića
+81,Limun,8,Voće i povrće
+81,Smrznuto povrće,38,Smrznuto
+81,Proteinski napitak,34,Pića
+81,Pirinač,22,Ostava
+81,Zeleni čaj,33,Pića
+82,Limun,8,Voće i povrće
+82,Pirinač,22,Ostava
+82,Šampon,49,Lična higijena
+82,Kafa,30,Pića
+83,Paradajz,6,Voće i povrće
+83,Crna čokolada,44,Grickalice
+83,Pasta za zube,48,Lična higijena
+83,Kafa,30,Pića
+83,Maslinovo ulje,24,Ostava
+84,Mlijeko,9,Mliječni proizvodi
+84,Pileća prsa,39,Meso i riba
+84,Limun,8,Voće i povrće
+84,File lososa,42,Meso i riba
+85,Banana,1,Voće i povrće
+85,Jabuke,5,Voće i povrće
+85,Integralni hljeb,17,Pekara
+85,Mlijeko,9,Mliječni proizvodi
+85,Smrznuta pica,35,Smrznuto
+85,Maslac,12,Mliječni proizvodi
+85,Jaja,13,Mliječni proizvodi
+86,Med,27,Ostava
+86,Mlijeko,9,Mliječni proizvodi
+86,Mljevena junetina,40,Meso i riba
+86,Kafa,30,Pića
+86,Krem sir,14,Mliječni proizvodi
+86,Đevreci,18,Pekara
+87,Med,27,Ostava
+87,Banana,1,Voće i povrće
+87,Grčki jogurt,10,Mliječni proizvodi
+87,Granola,26,Ostava
+88,Mlijeko,9,Mliječni proizvodi
+88,Gazirana voda,32,Pića
+89,Salsa sos,47,Grickalice
+89,Čedar sir,11,Mliječni proizvodi
+89,Tortilje,19,Pekara
+89,Dezodorans,51,Lična higijena
+89,Avokado,4,Voće i povrće
+90,Jabuke,5,Voće i povrće
+90,Ćureća prsa,41,Meso i riba
+90,Mlijeko,9,Mliječni proizvodi
+90,Čedar sir,11,Mliječni proizvodi
+90,Kafa,30,Pića
+90,Smrznuto povrće,38,Smrznuto
+91,Banana,1,Voće i povrće
+91,Salsa sos,47,Grickalice
+91,Mlijeko,9,Mliječni proizvodi
+91,Mljevena junetina,40,Meso i riba
+91,Čedar sir,11,Mliječni proizvodi
+91,Mocarela,15,Mliječni proizvodi
+91,Tortilje,19,Pekara
+91,Avokado,4,Voće i povrće
+91,Zeleni čaj,33,Pića
+92,Mlijeko,9,Mliječni proizvodi
+92,Banana,1,Voće i povrće
+92,Med,27,Ostava
+92,Granola,26,Ostava
+93,Borovnice,3,Voće i povrće
+93,Banana,1,Voće i povrće
+93,Mlijeko,9,Mliječni proizvodi
+93,Ovsene pahuljice,29,Ostava
+93,Pileća prsa,39,Meso i riba
+93,Tortilje,19,Pekara
+93,Proteinski napitak,34,Pića
+94,Borovnice,3,Voće i povrće
+94,Med,27,Ostava
+94,Ovsene pahuljice,29,Ostava
+94,Proteinski napitak,34,Pića
+95,Salsa sos,47,Grickalice
+95,Čedar sir,11,Mliječni proizvodi
+95,Avokado,4,Voće i povrće
+96,Jabuke,5,Voće i povrće
+96,Integralni hljeb,17,Pekara
+96,Mlijeko,9,Mliječni proizvodi
+96,Šampon,49,Lična higijena
+96,Čips,43,Grickalice
+96,Jaja,13,Mliječni proizvodi
+97,Čips,43,Grickalice
+97,Spanać,7,Voće i povrće
+98,Salsa sos,47,Grickalice
+98,Pileća prsa,39,Meso i riba
+98,Avokado,4,Voće i povrće
+98,Mješavina orašastih plodova,45,Grickalice
+98,Čips,43,Grickalice
+98,Jagode,2,Voće i povrće
+99,Pileća prsa,39,Meso i riba
+99,Pirinač,22,Ostava
+99,Jabuke,5,Voće i povrće
+99,Jaja,13,Mliječni proizvodi
+100,Jabuke,5,Voće i povrće
+100,Integralni hljeb,17,Pekara
+100,Jaja,13,Mliječni proizvodi
+100,Maslac,12,Mliječni proizvodi
+101,Mlijeko,9,Mliječni proizvodi
+101,Krem sir,14,Mliječni proizvodi
+101,Đevreci,18,Pekara
+101,Kafa,30,Pića
+102,Jabuke,5,Voće i povrće
+102,Salsa sos,47,Grickalice
+102,Mlijeko,9,Mliječni proizvodi
+102,Čedar sir,11,Mliječni proizvodi
+102,Krem sir,14,Mliječni proizvodi
+102,Tortilje,19,Pekara
+102,Sapun,50,Lična higijena
+102,Avokado,4,Voće i povrće
+103,Granola,26,Ostava
+103,Jabuke,5,Voće i povrće
+103,Mlijeko,9,Mliječni proizvodi
+103,Krem sir,14,Mliječni proizvodi
+103,Đevreci,18,Pekara
+104,Banana,1,Voće i povrće
+104,Granola,26,Ostava
+104,Med,27,Ostava
+104,Mljevena junetina,40,Meso i riba
+104,Čedar sir,11,Mliječni proizvodi
+104,Grčki jogurt,10,Mliječni proizvodi
+105,Kikiriki puter,25,Ostava
+105,Pirinač,22,Ostava
+105,Mocarela,15,Mliječni proizvodi
+106,Jabuke,5,Voće i povrće
+106,Mlijeko,9,Mliječni proizvodi
+106,Kafa,30,Pića
+106,Krem sir,14,Mliječni proizvodi
+106,Đevreci,18,Pekara
+107,Banana,1,Voće i povrće
+107,Mlijeko,9,Mliječni proizvodi
+107,Crna čokolada,44,Grickalice
+107,Sladoled,37,Smrznuto
+107,Ovsene pahuljice,29,Ostava
+107,Kafa,30,Pića
+107,Đevreci,18,Pekara
+107,File lososa,42,Meso i riba
+108,Jabuke,5,Voće i povrće
+108,Čedar sir,11,Mliječni proizvodi
+108,Ćureća prsa,41,Meso i riba
+109,Limun,8,Voće i povrće
+109,Borovnice,3,Voće i povrće
+109,Pasta za zube,48,Lična higijena
+109,Pileća prsa,39,Meso i riba
+109,Smrznuto povrće,38,Smrznuto
+109,Dezodorans,51,Lična higijena
+109,Pirinač,22,Ostava
+109,Jaja,13,Mliječni proizvodi
+109,Smrznuto bobičasto voće,36,Smrznuto
+110,Kikiriki puter,25,Ostava
+110,Ovsene pahuljice,29,Ostava
+110,Proteinski napitak,34,Pića
+111,Limun,8,Voće i povrće
+111,Crna čokolada,44,Grickalice
+111,Pileća prsa,39,Meso i riba
+111,File lososa,42,Meso i riba
+111,Spanać,7,Voće i povrće
+112,Pirinač,22,Ostava
+112,Granola,26,Ostava
+112,Grčki jogurt,10,Mliječni proizvodi
+112,Med,27,Ostava
+113,Integralni hljeb,17,Pekara
+113,Mlijeko,9,Mliječni proizvodi
+113,Dezodorans,51,Lična higijena
+113,File lososa,42,Meso i riba
+113,Pirinač,22,Ostava
+113,Jaja,13,Mliječni proizvodi
+114,Krem sir,14,Mliječni proizvodi
+114,Đevreci,18,Pekara
+114,Kafa,30,Pića
+115,Borovnice,3,Voće i povrće
+115,Banana,1,Voće i povrće
+115,Salsa sos,47,Grickalice
+115,Čedar sir,11,Mliječni proizvodi
+115,Sapun,50,Lična higijena
+115,Pirinač,22,Ostava
+115,Čips,43,Grickalice
+115,Avokado,4,Voće i povrće
+115,Jaja,13,Mliječni proizvodi
+116,Integralni hljeb,17,Pekara
+116,Ćureća prsa,41,Meso i riba
+116,Čedar sir,11,Mliječni proizvodi
+116,Ovsene pahuljice,29,Ostava
+116,Jaja,13,Mliječni proizvodi
+117,Jabuke,5,Voće i povrće
+117,Ćureća prsa,41,Meso i riba
+117,Čedar sir,11,Mliječni proizvodi
+117,Ovsene pahuljice,29,Ostava
+117,Kafa,30,Pića
+117,Tortilje,19,Pekara
+117,Sapun,50,Lična higijena
+118,Crna čokolada,44,Grickalice
+118,Kafa,30,Pića
+118,Gazirana voda,32,Pića
+118,Čips,43,Grickalice
+118,Spanać,7,Voće i povrće
+118,Smrznuto bobičasto voće,36,Smrznuto
+119,Tjestenina,23,Ostava
+119,Med,27,Ostava
+119,Mlijeko,9,Mliječni proizvodi
+119,Jagode,2,Voće i povrće
+119,Pirinač,22,Ostava
+119,Spanać,7,Voće i povrće
+120,Banana,1,Voće i povrće
+120,Granola,26,Ostava
+120,Med,27,Ostava
+120,Mlijeko,9,Mliječni proizvodi
+120,Grčki jogurt,10,Mliječni proizvodi
+120,Jaja,13,Mliječni proizvodi
+121,Banana,1,Voće i povrće
+121,Granola,26,Ostava
+121,Med,27,Ostava
+121,Kafa,30,Pića
+121,Jaja,13,Mliječni proizvodi
+121,Smrznuto bobičasto voće,36,Smrznuto
+122,Banana,1,Voće i povrće
+122,Jabuke,5,Voće i povrće
+122,Integralni hljeb,17,Pekara
+122,Ćureća prsa,41,Meso i riba
+122,Čedar sir,11,Mliječni proizvodi
+122,Smrznuta pica,35,Smrznuto
+122,Pileća prsa,39,Meso i riba
+122,Jagode,2,Voće i povrće
+123,Limun,8,Voće i povrće
+123,Jabuke,5,Voće i povrće
+123,Proteinski napitak,34,Pića
+123,File lososa,42,Meso i riba
+123,Pirinač,22,Ostava
+123,Spanać,7,Voće i povrće
+124,File lososa,42,Meso i riba
+124,Pirinač,22,Ostava
+124,Jabuke,5,Voće i povrće
+124,Limun,8,Voće i povrće
+125,Ćureća prsa,41,Meso i riba
+125,Salsa sos,47,Grickalice
+125,Mlijeko,9,Mliječni proizvodi
+125,Čedar sir,11,Mliječni proizvodi
+125,Tortilje,19,Pekara
+125,Mješavina orašastih plodova,45,Grickalice
+125,Sok od pomorandže,31,Pića
+125,Avokado,4,Voće i povrće
+126,Granola,26,Ostava
+126,Integralni hljeb,17,Pekara
+126,Mlijeko,9,Mliječni proizvodi
+126,Kafa,30,Pića
+126,Smrznuta pica,35,Smrznuto
+126,Krem sir,14,Mliječni proizvodi
+126,Sok od pomorandže,31,Pića
+127,Granola,26,Ostava
+127,Grčki jogurt,10,Mliječni proizvodi
+127,Kikiriki puter,25,Ostava
+127,Maslac,12,Mliječni proizvodi
+127,Pirinač,22,Ostava
+127,Jaja,13,Mliječni proizvodi
+128,Pita hljeb,21,Pekara
+128,Borovnice,3,Voće i povrće
+128,Banana,1,Voće i povrće
+128,Ovsene pahuljice,29,Ostava
+128,Proteinski napitak,34,Pića
+128,Spanać,7,Voće i povrće
+129,Banana,1,Voće i povrće
+129,Žitarice,28,Ostava
+129,Integralni hljeb,17,Pekara
+129,Ćureća prsa,41,Meso i riba
+129,Mlijeko,9,Mliječni proizvodi
+129,Dezodorans,51,Lična higijena
+129,Đevreci,18,Pekara
+129,Maslac,12,Mliječni proizvodi
+129,Jaja,13,Mliječni proizvodi
+130,Banana,1,Voće i povrće
+130,Grčki jogurt,10,Mliječni proizvodi
+130,Jaja,13,Mliječni proizvodi
+130,Granola,26,Ostava
+131,Krem sir,14,Mliječni proizvodi
+131,Đevreci,18,Pekara
+131,Kafa,30,Pića
+132,Jabuke,5,Voće i povrće
+132,Integralni hljeb,17,Pekara
+132,Ćureća prsa,41,Meso i riba
+132,Mlijeko,9,Mliječni proizvodi
+132,Čedar sir,11,Mliječni proizvodi
+133,Limun,8,Voće i povrće
+133,Jabuke,5,Voće i povrće
+133,Kafa,30,Pića
+133,Smrznuto povrće,38,Smrznuto
+133,Pirinač,22,Ostava
+133,Krekeri,46,Grickalice
+134,Mješavina orašastih plodova,45,Grickalice
+134,Krekeri,46,Grickalice
+135,Banana,1,Voće i povrće
+135,Paradajz,6,Voće i povrće
+135,Jabuke,5,Voće i povrće
+135,Mlijeko,9,Mliječni proizvodi
+135,Mljevena junetina,40,Meso i riba
+135,Krem sir,14,Mliječni proizvodi
+135,Đevreci,18,Pekara
+135,Jaja,13,Mliječni proizvodi
+136,Limun,8,Voće i povrće
+136,Tjestenina,23,Ostava
+136,Jabuke,5,Voće i povrće
+136,Crna čokolada,44,Grickalice
+136,Pileća prsa,39,Meso i riba
+136,Smrznuto povrće,38,Smrznuto
+136,Proteinski napitak,34,Pića
+136,Pirinač,22,Ostava
+136,Jaja,13,Mliječni proizvodi
+137,Jabuke,5,Voće i povrće
+137,Kafa,30,Pića
+137,Krem sir,14,Mliječni proizvodi
+137,Kroasan,20,Pekara
+137,Đevreci,18,Pekara
+138,Ćureća prsa,41,Meso i riba
+138,Mlijeko,9,Mliječni proizvodi
+138,Kafa,30,Pića
+138,Đevreci,18,Pekara
+138,Jaja,13,Mliječni proizvodi
+139,Limun,8,Voće i povrće
+139,Borovnice,3,Voće i povrće
+139,Paradajz,6,Voće i povrće
+139,Mlijeko,9,Mliječni proizvodi
+139,Pileća prsa,39,Meso i riba
+139,Smrznuto povrće,38,Smrznuto
+139,Pirinač,22,Ostava
+139,Jagode,2,Voće i povrće
+140,Banana,1,Voće i povrće
+140,Jabuke,5,Voće i povrće
+140,Integralni hljeb,17,Pekara
+140,Ćureća prsa,41,Meso i riba
+140,Crna čokolada,44,Grickalice
+140,Čedar sir,11,Mliječni proizvodi
+141,Tjestenina,23,Ostava
+141,Salsa sos,47,Grickalice
+141,Crna čokolada,44,Grickalice
+141,Gazirana voda,32,Pića
+141,Čips,43,Grickalice
+142,Jabuke,5,Voće i povrće
+142,Mljevena junetina,40,Meso i riba
+142,Crna čokolada,44,Grickalice
+142,Kikiriki puter,25,Ostava
+142,Gazirana voda,32,Pića
+142,Čips,43,Grickalice
+143,Crna čokolada,44,Grickalice
+143,Kroasan,20,Pekara
+143,Gazirana voda,32,Pića
+143,Kafa,30,Pića
+144,Banana,1,Voće i povrće
+144,Granola,26,Ostava
+144,Med,27,Ostava
+144,Mlijeko,9,Mliječni proizvodi
+144,Grčki jogurt,10,Mliječni proizvodi
+144,Smrznuta pica,35,Smrznuto
+144,Tortilje,19,Pekara
+145,Mlijeko,9,Mliječni proizvodi
+145,Jaja,13,Mliječni proizvodi
+146,Crna čokolada,44,Grickalice
+146,Gazirana voda,32,Pića
+146,Maslinovo ulje,24,Ostava
+146,Jaja,13,Mliječni proizvodi
+146,Smrznuto bobičasto voće,36,Smrznuto
+147,Pita hljeb,21,Pekara
+147,Banana,1,Voće i povrće
+147,Mlijeko,9,Mliječni proizvodi
+147,Mljevena junetina,40,Meso i riba
+147,Kafa,30,Pića
+147,Krem sir,14,Mliječni proizvodi
+147,Đevreci,18,Pekara
+148,Mlijeko,9,Mliječni proizvodi
+148,Krem sir,14,Mliječni proizvodi
+148,Kafa,30,Pića
+149,Salsa sos,47,Grickalice
+149,Sladoled,37,Smrznuto
+149,Čedar sir,11,Mliječni proizvodi
+149,Mocarela,15,Mliječni proizvodi
+149,Tortilje,19,Pekara
+149,Avokado,4,Voće i povrće
+150,Jagode,2,Voće i povrće
+150,Integralni hljeb,17,Pekara
+150,Čedar sir,11,Mliječni proizvodi
+150,Ćureća prsa,41,Meso i riba
+151,Borovnice,3,Voće i povrće
+151,Jabuke,5,Voće i povrće
+151,Ovsene pahuljice,29,Ostava
+151,Kikiriki puter,25,Ostava
+151,Proteinski napitak,34,Pića
+152,Tjestenina,23,Ostava
+152,Mljevena junetina,40,Meso i riba
+152,Mocarela,15,Mliječni proizvodi
+152,Sok od pomorandže,31,Pića
+152,Maslinovo ulje,24,Ostava
+153,Paradajz,6,Voće i povrće
+153,Tjestenina,23,Ostava
+153,Mocarela,15,Mliječni proizvodi
+153,Dezodorans,51,Lična higijena
+153,Smrznuto bobičasto voće,36,Smrznuto
+154,Jabuke,5,Voće i povrće
+154,Kafa,30,Pića
+154,Pileća prsa,39,Meso i riba
+154,Smrznuto povrće,38,Smrznuto
+154,Pirinač,22,Ostava
+155,Jabuke,5,Voće i povrće
+155,Salsa sos,47,Grickalice
+155,Čips,43,Grickalice
+155,Avokado,4,Voće i povrće
+155,Kefir,16,Mliječni proizvodi
+156,Limun,8,Voće i povrće
+156,Med,27,Ostava
+156,File lososa,42,Meso i riba
+156,Pirinač,22,Ostava
+156,Spanać,7,Voće i povrće
+156,Jaja,13,Mliječni proizvodi
+157,Borovnice,3,Voće i povrće
+157,Ovsene pahuljice,29,Ostava
+157,Jaja,13,Mliječni proizvodi
+157,Proteinski napitak,34,Pića
+158,Borovnice,3,Voće i povrće
+158,Krem sir,14,Mliječni proizvodi
+158,Banana,1,Voće i povrće
+158,Kafa,30,Pića
+159,Limun,8,Voće i povrće
+159,Pileća prsa,39,Meso i riba
+159,Đevreci,18,Pekara
+159,Pirinač,22,Ostava
+159,Jaja,13,Mliječni proizvodi
+160,Pita hljeb,21,Pekara
+160,Jabuke,5,Voće i povrće
+160,Žitarice,28,Ostava
+160,Salsa sos,47,Grickalice
+160,Čedar sir,11,Mliječni proizvodi
+160,Tortilje,19,Pekara
+160,Avokado,4,Voće i povrće
+160,Zeleni čaj,33,Pića
+161,Integralni hljeb,17,Pekara
+161,Mlijeko,9,Mliječni proizvodi
+161,Kroasan,20,Pekara
+161,Smrznuto povrće,38,Smrznuto
+161,Maslac,12,Mliječni proizvodi
+162,Limun,8,Voće i povrće
+162,Banana,1,Voće i povrće
+162,Jabuke,5,Voće i povrće
+162,Integralni hljeb,17,Pekara
+162,Ćureća prsa,41,Meso i riba
+162,Čedar sir,11,Mliječni proizvodi
+162,Mješavina orašastih plodova,45,Grickalice
+163,Limun,8,Voće i povrće
+163,Šampon,49,Lična higijena
+163,Pileća prsa,39,Meso i riba
+163,Krem sir,14,Mliječni proizvodi
+163,Pirinač,22,Ostava
+163,Čips,43,Grickalice
+163,Kefir,16,Mliječni proizvodi
+164,Pita hljeb,21,Pekara
+164,Banana,1,Voće i povrće
+164,Jabuke,5,Voće i povrće
+164,Integralni hljeb,17,Pekara
+164,Čedar sir,11,Mliječni proizvodi
+164,Grčki jogurt,10,Mliječni proizvodi
+164,Smrznuta pica,35,Smrznuto
+164,Jaja,13,Mliječni proizvodi
+165,Limun,8,Voće i povrće
+165,Crna čokolada,44,Grickalice
+165,Kafa,30,Pića
+165,Avokado,4,Voće i povrće
+165,File lososa,42,Meso i riba
+165,Pirinač,22,Ostava
+165,Spanać,7,Voće i povrće
+165,Jaja,13,Mliječni proizvodi
+165,Smrznuto bobičasto voće,36,Smrznuto
+166,Mlijeko,9,Mliječni proizvodi
+166,Pileća prsa,39,Meso i riba
+166,Pirinač,22,Ostava
+166,Kafa,30,Pića
+167,Borovnice,3,Voće i povrće
+167,Paradajz,6,Voće i povrće
+167,Crna čokolada,44,Grickalice
+167,Ovsene pahuljice,29,Ostava
+167,Kikiriki puter,25,Ostava
+168,Limun,8,Voće i povrće
+168,Mlijeko,9,Mliječni proizvodi
+168,Crna čokolada,44,Grickalice
+168,Kafa,30,Pića
+168,File lososa,42,Meso i riba
+169,Limun,8,Voće i povrće
+169,Banana,1,Voće i povrće
+169,Jabuke,5,Voće i povrće
+169,Mljevena junetina,40,Meso i riba
+169,Sapun,50,Lična higijena
+169,Jagode,2,Voće i povrće
+169,File lososa,42,Meso i riba
+169,Pirinač,22,Ostava
+169,Spanać,7,Voće i povrće
+170,Tjestenina,23,Ostava
+170,Paradajz,6,Voće i povrće
+170,Mlijeko,9,Mliječni proizvodi
+170,Šampon,49,Lična higijena
+170,Mocarela,15,Mliječni proizvodi
+170,Maslinovo ulje,24,Ostava
+171,Banana,1,Voće i povrće
+171,Čips,43,Grickalice
+171,Granola,26,Ostava
+172,File lososa,42,Meso i riba
+172,Čips,43,Grickalice
+172,Spanać,7,Voće i povrće
+172,Limun,8,Voće i povrće
+173,Banana,1,Voće i povrće
+173,Crna čokolada,44,Grickalice
+173,Grčki jogurt,10,Mliječni proizvodi
+173,Čips,43,Grickalice
+173,Krekeri,46,Grickalice
+174,Banana,1,Voće i povrće
+174,Paradajz,6,Voće i povrće
+174,Ovsene pahuljice,29,Ostava
+174,Smrznuta pica,35,Smrznuto
+174,Proteinski napitak,34,Pića
+175,Tjestenina,23,Ostava
+175,Banana,1,Voće i povrće
+175,Paradajz,6,Voće i povrće
+175,Mocarela,15,Mliječni proizvodi
+175,Pirinač,22,Ostava
+175,Maslinovo ulje,24,Ostava
+176,Pirinač,22,Ostava
+176,Banana,1,Voće i povrće
+176,Granola,26,Ostava
+177,Pita hljeb,21,Pekara
+177,Tjestenina,23,Ostava
+177,Jabuke,5,Voće i povrće
+177,Šampon,49,Lična higijena
+177,Mocarela,15,Mliječni proizvodi
+177,Krem sir,14,Mliječni proizvodi
+177,Maslinovo ulje,24,Ostava
+178,Salsa sos,47,Grickalice
+178,Pirinač,22,Ostava
+178,Tortilje,19,Pekara
+178,Banana,1,Voće i povrće
+179,Tjestenina,23,Ostava
+179,Salsa sos,47,Grickalice
+179,Čedar sir,11,Mliječni proizvodi
+179,Kafa,30,Pića
+179,Mocarela,15,Mliječni proizvodi
+179,Maslinovo ulje,24,Ostava
+180,Salsa sos,47,Grickalice
+180,Čedar sir,11,Mliječni proizvodi
+180,Kafa,30,Pića
+180,Tortilje,19,Pekara
+180,Jaja,13,Mliječni proizvodi
+181,Banana,1,Voće i povrće
+181,Granola,26,Ostava
+181,Med,27,Ostava
+181,Sok od pomorandže,31,Pića
+181,Gazirana voda,32,Pića
+181,Čips,43,Grickalice
+181,Jagode,2,Voće i povrće
+182,Banana,1,Voće i povrće
+182,Granola,26,Ostava
+182,Med,27,Ostava
+182,Grčki jogurt,10,Mliječni proizvodi
+182,Spanać,7,Voće i povrće
+183,Integralni hljeb,17,Pekara
+183,Mlijeko,9,Mliječni proizvodi
+183,Mješavina orašastih plodova,45,Grickalice
+183,Maslac,12,Mliječni proizvodi
+183,Jaja,13,Mliječni proizvodi
+184,Mlijeko,9,Mliječni proizvodi
+184,Tjestenina,23,Ostava
+184,Mocarela,15,Mliječni proizvodi
+185,Borovnice,3,Voće i povrće
+185,Jabuke,5,Voće i povrće
+185,Kafa,30,Pića
+185,Krem sir,14,Mliječni proizvodi
+185,Sok od pomorandže,31,Pića
+185,Đevreci,18,Pekara
+186,Jabuke,5,Voće i povrće
+186,Čedar sir,11,Mliječni proizvodi
+186,Kroasan,20,Pekara
+186,Smrznuto povrće,38,Smrznuto
+186,Pirinač,22,Ostava
+187,Tjestenina,23,Ostava
+187,Ćureća prsa,41,Meso i riba
+187,Pasta za zube,48,Lična higijena
+187,Čedar sir,11,Mliječni proizvodi
+187,Avokado,4,Voće i povrće
+187,Spanać,7,Voće i povrće
+187,Jaja,13,Mliječni proizvodi
+188,Tjestenina,23,Ostava
+188,Crna čokolada,44,Grickalice
+188,Mocarela,15,Mliječni proizvodi
+188,Gazirana voda,32,Pića
+188,Čips,43,Grickalice
+189,Limun,8,Voće i povrće
+189,Banana,1,Voće i povrće
+189,Jabuke,5,Voće i povrće
+189,Kikiriki puter,25,Ostava
+189,Pirinač,22,Ostava
+189,Spanać,7,Voće i povrće
+190,Mlijeko,9,Mliječni proizvodi
+190,Kafa,30,Pića
+190,Krem sir,14,Mliječni proizvodi
+190,Đevreci,18,Pekara
+190,Zeleni čaj,33,Pića
+190,Smrznuto bobičasto voće,36,Smrznuto
+191,Crna čokolada,44,Grickalice
+191,Čips,43,Grickalice
+191,Gazirana voda,32,Pića
+191,Kafa,30,Pića
+192,Limun,8,Voće i povrće
+192,Jabuke,5,Voće i povrće
+192,Med,27,Ostava
+192,Mlijeko,9,Mliječni proizvodi
+192,Kroasan,20,Pekara
+192,Đevreci,18,Pekara
+192,Pirinač,22,Ostava
+193,Jabuke,5,Voće i povrće
+193,Mljevena junetina,40,Meso i riba
+193,Ovsene pahuljice,29,Ostava
+193,Kafa,30,Pića
+193,Kikiriki puter,25,Ostava
+193,Proteinski napitak,34,Pića
+193,Pirinač,22,Ostava
+194,Salsa sos,47,Grickalice
+194,Tortilje,19,Pekara
+194,Avokado,4,Voće i povrće
+194,Granola,26,Ostava
+195,Jabuke,5,Voće i povrće
+195,Salsa sos,47,Grickalice
+195,Čedar sir,11,Mliječni proizvodi
+195,Smrznuta pica,35,Smrznuto
+195,Tortilje,19,Pekara
+195,Smrznuto povrće,38,Smrznuto
+195,Maslac,12,Mliječni proizvodi
+195,Avokado,4,Voće i povrće
+195,Jaja,13,Mliječni proizvodi
+196,Ćureća prsa,41,Meso i riba
+196,Mlijeko,9,Mliječni proizvodi
+196,Kroasan,20,Pekara
+196,File lososa,42,Meso i riba
+196,Pirinač,22,Ostava
+196,Spanać,7,Voće i povrće
+196,Jaja,13,Mliječni proizvodi
+197,Borovnice,3,Voće i povrće
+197,Tjestenina,23,Ostava
+197,Paradajz,6,Voće i povrće
+197,Mocarela,15,Mliječni proizvodi
+197,Smrznuta pica,35,Smrznuto
+197,Dezodorans,51,Lična higijena
+197,Maslinovo ulje,24,Ostava
+198,Banana,1,Voće i povrće
+198,Granola,26,Ostava
+198,Crna čokolada,44,Grickalice
+198,Čedar sir,11,Mliječni proizvodi
+198,Kafa,30,Pića
+198,Tortilje,19,Pekara
+198,File lososa,42,Meso i riba
+199,Salsa sos,47,Grickalice
+199,Crna čokolada,44,Grickalice
+199,Čedar sir,11,Mliječni proizvodi
+199,Kafa,30,Pića
+199,Sapun,50,Lična higijena
+199,Avokado,4,Voće i povrće
+200,Jabuke,5,Voće i povrće
+200,Integralni hljeb,17,Pekara
+200,Ćureća prsa,41,Meso i riba
+200,Kroasan,20,Pekara
+200,Pirinač,22,Ostava
+200,Jaja,13,Mliječni proizvodi
+201,Ovsene pahuljice,29,Ostava
+201,Kafa,30,Pića
+201,Kikiriki puter,25,Ostava
+201,Proteinski napitak,34,Pića
+201,Jaja,13,Mliječni proizvodi
+202,Granola,26,Ostava
+202,Salsa sos,47,Grickalice
+202,Mlijeko,9,Mliječni proizvodi
+202,Čedar sir,11,Mliječni proizvodi
+202,Tortilje,19,Pekara
+202,Jaja,13,Mliječni proizvodi
+203,Mlijeko,9,Mliječni proizvodi
+203,Šampon,49,Lična higijena
+203,Kafa,30,Pića
+203,Krem sir,14,Mliječni proizvodi
+203,Đevreci,18,Pekara
+203,Krekeri,46,Grickalice
+204,Mlijeko,9,Mliječni proizvodi
+204,Kikiriki puter,25,Ostava
+204,Pileća prsa,39,Meso i riba
+204,Maslac,12,Mliječni proizvodi
+204,Jaja,13,Mliječni proizvodi
+205,Pita hljeb,21,Pekara
+205,Banana,1,Voće i povrće
+205,Jabuke,5,Voće i povrće
+205,Integralni hljeb,17,Pekara
+205,Ćureća prsa,41,Meso i riba
+205,Čedar sir,11,Mliječni proizvodi
+206,Integralni hljeb,17,Pekara
+206,Mlijeko,9,Mliječni proizvodi
+206,Mješavina orašastih plodova,45,Grickalice
+206,Maslac,12,Mliječni proizvodi
+206,File lososa,42,Meso i riba
+206,Jaja,13,Mliječni proizvodi
+206,Smrznuto bobičasto voće,36,Smrznuto
+207,Banana,1,Voće i povrće
+207,Zeleni čaj,33,Pića
+207,Med,27,Ostava
+207,Mlijeko,9,Mliječni proizvodi
+207,Kafa,30,Pića
+207,Krem sir,14,Mliječni proizvodi
+207,Đevreci,18,Pekara
+207,Gazirana voda,32,Pića
+207,File lososa,42,Meso i riba
+207,Jaja,13,Mliječni proizvodi
+208,Borovnice,3,Voće i povrće
+208,Banana,1,Voće i povrće
+208,Proteinski napitak,34,Pića
+208,Kikiriki puter,25,Ostava
+208,Sapun,50,Lična higijena
+209,Kikiriki puter,25,Ostava
+209,Borovnice,3,Voće i povrće
+209,Proteinski napitak,34,Pića
+210,Kikiriki puter,25,Ostava
+210,Borovnice,3,Voće i povrće
+211,Mlijeko,9,Mliječni proizvodi
+211,Ovsene pahuljice,29,Ostava
+211,Krem sir,14,Mliječni proizvodi
+211,Dezodorans,51,Lična higijena
+211,Proteinski napitak,34,Pića
+212,Med,27,Ostava
+212,Banana,1,Voće i povrće
+212,Grčki jogurt,10,Mliječni proizvodi
+212,Granola,26,Ostava
+213,Mlijeko,9,Mliječni proizvodi
+213,Šampon,49,Lična higijena
+214,Jabuke,5,Voće i povrće
+214,Crna čokolada,44,Grickalice
+214,Pasta za zube,48,Lična higijena
+214,Gazirana voda,32,Pića
+214,Đevreci,18,Pekara
+214,Mješavina orašastih plodova,45,Grickalice
+214,Čips,43,Grickalice
+214,Maslinovo ulje,24,Ostava
+215,Kikiriki puter,25,Ostava
+215,Ovsene pahuljice,29,Ostava
+216,Crna čokolada,44,Grickalice
+216,Šampon,49,Lična higijena
+216,Kafa,30,Pića
+216,File lososa,42,Meso i riba
+216,Pirinač,22,Ostava
+217,Banana,1,Voće i povrće
+217,Med,27,Ostava
+217,Mlijeko,9,Mliječni proizvodi
+217,Grčki jogurt,10,Mliječni proizvodi
+217,File lososa,42,Meso i riba
+218,Limun,8,Voće i povrće
+218,Salsa sos,47,Grickalice
+218,Kafa,30,Pića
+218,Pileća prsa,39,Meso i riba
+218,Smrznuto povrće,38,Smrznuto
+218,Mješavina orašastih plodova,45,Grickalice
+219,Limun,8,Voće i povrće
+219,Tjestenina,23,Ostava
+219,Banana,1,Voće i povrće
+219,Paradajz,6,Voće i povrće
+219,Jabuke,5,Voće i povrće
+219,Žitarice,28,Ostava
+219,Mocarela,15,Mliječni proizvodi
+219,Maslinovo ulje,24,Ostava
+220,Banana,1,Voće i povrće
+220,Mlijeko,9,Mliječni proizvodi
+220,Kafa,30,Pića
+220,Đevreci,18,Pekara
+220,File lososa,42,Meso i riba
+221,Paradajz,6,Voće i povrće
+221,Mlijeko,9,Mliječni proizvodi
+221,Kafa,30,Pića
+221,Krem sir,14,Mliječni proizvodi
+221,Đevreci,18,Pekara
+221,Spanać,7,Voće i povrće
+222,Mlijeko,9,Mliječni proizvodi
+222,Salsa sos,47,Grickalice
+222,Kafa,30,Pića
+222,Pileća prsa,39,Meso i riba
+222,Tortilje,19,Pekara
+222,Đevreci,18,Pekara
+222,Sapun,50,Lična higijena
+223,Granola,26,Ostava
+223,Med,27,Ostava
+223,Grčki jogurt,10,Mliječni proizvodi
+223,Kafa,30,Pića
+223,Gazirana voda,32,Pića
+224,Jabuke,5,Voće i povrće
+224,Med,27,Ostava
+224,Crna čokolada,44,Grickalice
+224,Smrznuta pica,35,Smrznuto
+224,Gazirana voda,32,Pića
+224,Čips,43,Grickalice
+224,Maslinovo ulje,24,Ostava
+225,Banana,1,Voće i povrće
+225,Ćureća prsa,41,Meso i riba
+225,Zeleni čaj,33,Pića
+225,Kafa,30,Pića
+225,Krem sir,14,Mliječni proizvodi
+225,Tortilje,19,Pekara
+225,Krekeri,46,Grickalice
+225,Jaja,13,Mliječni proizvodi
+226,Mlijeko,9,Mliječni proizvodi
+226,Crna čokolada,44,Grickalice
+226,Kafa,30,Pića
+226,Smrznuta pica,35,Smrznuto
+226,Gazirana voda,32,Pića
+226,Čips,43,Grickalice
+226,Jaja,13,Mliječni proizvodi
+227,Banana,1,Voće i povrće
+227,Jabuke,5,Voće i povrće
+227,Salsa sos,47,Grickalice
+227,Tortilje,19,Pekara
+227,Avokado,4,Voće i povrće
+228,Jabuke,5,Voće i povrće
+228,Crna čokolada,44,Grickalice
+228,Kafa,30,Pića
+228,Gazirana voda,32,Pića
+228,Čips,43,Grickalice
+228,Jaja,13,Mliječni proizvodi
+229,Mlijeko,9,Mliječni proizvodi
+229,Đevreci,18,Pekara
+229,Kafa,30,Pića
+230,Banana,1,Voće i povrće
+230,Jabuke,5,Voće i povrće
+230,Granola,26,Ostava
+230,Integralni hljeb,17,Pekara
+230,Med,27,Ostava
+230,Čedar sir,11,Mliječni proizvodi
+230,Grčki jogurt,10,Mliječni proizvodi
+230,Maslinovo ulje,24,Ostava
+231,Banana,1,Voće i povrće
+231,Integralni hljeb,17,Pekara
+231,Kafa,30,Pića
+231,Maslac,12,Mliječni proizvodi
+231,Jaja,13,Mliječni proizvodi
+232,Limun,8,Voće i povrće
+232,Banana,1,Voće i povrće
+232,Jabuke,5,Voće i povrće
+232,Med,27,Ostava
+232,Zeleni čaj,33,Pića
+233,Jaja,13,Mliječni proizvodi
+233,Banana,1,Voće i povrće
+233,Maslinovo ulje,24,Ostava
+233,Kafa,30,Pića
+234,Limun,8,Voće i povrće
+234,Grčki jogurt,10,Mliječni proizvodi
+234,Pileća prsa,39,Meso i riba
+234,Smrznuto povrće,38,Smrznuto
+234,Pirinač,22,Ostava
+235,Granola,26,Ostava
+235,Med,27,Ostava
+235,Mlijeko,9,Mliječni proizvodi
+235,Grčki jogurt,10,Mliječni proizvodi
+235,Krem sir,14,Mliječni proizvodi
+235,Spanać,7,Voće i povrće
+236,Banana,1,Voće i povrće
+236,Kafa,30,Pića
+236,Mješavina orašastih plodova,45,Grickalice
+236,Spanać,7,Voće i povrće
+236,Maslinovo ulje,24,Ostava
+236,Jaja,13,Mliječni proizvodi
+237,Granola,26,Ostava
+237,Integralni hljeb,17,Pekara
+237,Mlijeko,9,Mliječni proizvodi
+237,Kafa,30,Pića
+237,Mješavina orašastih plodova,45,Grickalice
+237,Maslac,12,Mliječni proizvodi
+237,Jaja,13,Mliječni proizvodi
+238,Limun,8,Voće i povrće
+238,Tjestenina,23,Ostava
+238,Salsa sos,47,Grickalice
+238,Čedar sir,11,Mliječni proizvodi
+238,Kafa,30,Pića
+238,Smrznuta pica,35,Smrznuto
+238,Tortilje,19,Pekara
+238,Avokado,4,Voće i povrće
+238,Jaja,13,Mliječni proizvodi
+239,Tjestenina,23,Ostava
+239,Grčki jogurt,10,Mliječni proizvodi
+239,Maslinovo ulje,24,Ostava
+239,Paradajz,6,Voće i povrće
+240,Paradajz,6,Voće i povrće
+240,Maslinovo ulje,24,Ostava
+240,Mlijeko,9,Mliječni proizvodi
+240,Kafa,30,Pića
+240,Mocarela,15,Mliječni proizvodi
+240,Spanać,7,Voće i povrće
+240,Kefir,16,Mliječni proizvodi
+241,Jabuke,5,Voće i povrće
+241,Integralni hljeb,17,Pekara
+241,Mlijeko,9,Mliječni proizvodi
+241,Kafa,30,Pića
+241,Krem sir,14,Mliječni proizvodi
+241,Jagode,2,Voće i povrće
+242,Paradajz,6,Voće i povrće
+242,Žitarice,28,Ostava
+242,Jabuke,5,Voće i povrće
+242,Granola,26,Ostava
+242,Salsa sos,47,Grickalice
+242,Mocarela,15,Mliječni proizvodi
+242,Gazirana voda,32,Pića
+242,Jaja,13,Mliječni proizvodi
+243,Banana,1,Voće i povrće
+243,Granola,26,Ostava
+243,Med,27,Ostava
+243,Grčki jogurt,10,Mliječni proizvodi
+243,Gazirana voda,32,Pića
+243,Jaja,13,Mliječni proizvodi
+244,File lososa,42,Meso i riba
+244,Pirinač,22,Ostava
+244,Spanać,7,Voće i povrće
+244,Limun,8,Voće i povrće
+245,Jabuke,5,Voće i povrće
+245,Crna čokolada,44,Grickalice
+245,Mocarela,15,Mliječni proizvodi
+245,Pileća prsa,39,Meso i riba
+245,Čips,43,Grickalice
+246,Granola,26,Ostava
+246,Jabuke,5,Voće i povrće
+246,Đevreci,18,Pekara
+247,Limun,8,Voće i povrće
+247,Maslac,12,Mliječni proizvodi
+248,Tjestenina,23,Ostava
+248,Gazirana voda,32,Pića
+248,Banana,1,Voće i povrće
+248,Mocarela,15,Mliječni proizvodi
+249,Limun,8,Voće i povrće
+249,File lososa,42,Meso i riba
+249,Pirinač,22,Ostava
+249,Spanać,7,Voće i povrće
+249,Jaja,13,Mliječni proizvodi
+250,Krem sir,14,Mliječni proizvodi
+250,Đevreci,18,Pekara
+251,Pita hljeb,21,Pekara
+251,Salsa sos,47,Grickalice
+251,Čedar sir,11,Mliječni proizvodi
+251,Tortilje,19,Pekara
+251,Maslac,12,Mliječni proizvodi
+251,File lososa,42,Meso i riba
+251,Avokado,4,Voće i povrće
+252,Mlijeko,9,Mliječni proizvodi
+252,File lososa,42,Meso i riba
+252,Pirinač,22,Ostava
+252,Jabuke,5,Voće i povrće
+253,Jabuke,5,Voće i povrće
+253,Ćureća prsa,41,Meso i riba
+253,Pasta za zube,48,Lična higijena
+253,Grčki jogurt,10,Mliječni proizvodi
+253,Pirinač,22,Ostava
+254,Banana,1,Voće i povrće
+254,Mlijeko,9,Mliječni proizvodi
+254,Krem sir,14,Mliječni proizvodi
+254,Kefir,16,Mliječni proizvodi
+254,Jaja,13,Mliječni proizvodi
+255,Mlijeko,9,Mliječni proizvodi
+255,Smrznuta pica,35,Smrznuto
+255,Kikiriki puter,25,Ostava
+255,Maslac,12,Mliječni proizvodi
+255,Jaja,13,Mliječni proizvodi
+256,Jabuke,5,Voće i povrće
+256,Spanać,7,Voće i povrće
+256,Jaja,13,Mliječni proizvodi
+256,Kafa,30,Pića
+257,Salsa sos,47,Grickalice
+257,Mlijeko,9,Mliječni proizvodi
+257,Čedar sir,11,Mliječni proizvodi
+257,Tortilje,19,Pekara
+257,Avokado,4,Voće i povrće
+258,Banana,1,Voće i povrće
+258,Integralni hljeb,17,Pekara
+258,Mlijeko,9,Mliječni proizvodi
+258,Tortilje,19,Pekara
+258,Kroasan,20,Pekara
+258,Čips,43,Grickalice
+259,Tjestenina,23,Ostava
+259,Banana,1,Voće i povrće
+259,Paradajz,6,Voće i povrće
+259,Mlijeko,9,Mliječni proizvodi
+259,Mocarela,15,Mliječni proizvodi
+259,Jagode,2,Voće i povrće
+259,Spanać,7,Voće i povrće
+259,Maslinovo ulje,24,Ostava
+259,Jaja,13,Mliječni proizvodi
+260,Tjestenina,23,Ostava
+260,Jabuke,5,Voće i povrće
+260,Paradajz,6,Voće i povrće
+260,Mocarela,15,Mliječni proizvodi
+260,Kikiriki puter,25,Ostava
+260,Maslac,12,Mliječni proizvodi
+260,Maslinovo ulje,24,Ostava
+261,Jabuke,5,Voće i povrće
+261,Med,27,Ostava
+261,Salsa sos,47,Grickalice
+261,Čedar sir,11,Mliječni proizvodi
+261,Smrznuta pica,35,Smrznuto
+261,Tortilje,19,Pekara
+261,Avokado,4,Voće i povrće
+261,Jaja,13,Mliječni proizvodi
+262,Paradajz,6,Voće i povrće
+262,Jabuke,5,Voće i povrće
+262,Integralni hljeb,17,Pekara
+262,Ćureća prsa,41,Meso i riba
+262,Granola,26,Ostava
+262,Čedar sir,11,Mliječni proizvodi
+263,Banana,1,Voće i povrće
+263,Med,27,Ostava
+263,Mlijeko,9,Mliječni proizvodi
+263,Kafa,30,Pića
+263,Jaja,13,Mliječni proizvodi
+264,Mlijeko,9,Mliječni proizvodi
+264,Krem sir,14,Mliječni proizvodi
+264,Đevreci,18,Pekara
+264,Kafa,30,Pića
+265,Limun,8,Voće i povrće
+265,Integralni hljeb,17,Pekara
+265,Med,27,Ostava
+265,Mlijeko,9,Mliječni proizvodi
+265,Grčki jogurt,10,Mliječni proizvodi
+265,Maslac,12,Mliječni proizvodi
+265,Jaja,13,Mliječni proizvodi
+266,Banana,1,Voće i povrće
+266,Integralni hljeb,17,Pekara
+266,Mlijeko,9,Mliječni proizvodi
+266,Kafa,30,Pića
+266,Kikiriki puter,25,Ostava
+266,Krem sir,14,Mliječni proizvodi
+266,File lososa,42,Meso i riba
+267,Borovnice,3,Voće i povrće
+267,Ovsene pahuljice,29,Ostava
+267,Kikiriki puter,25,Ostava
+267,Proteinski napitak,34,Pića
+267,Avokado,4,Voće i povrće
+268,Kikiriki puter,25,Ostava
+268,Jabuke,5,Voće i povrće
+268,Mlijeko,9,Mliječni proizvodi
+269,Limun,8,Voće i povrće
+269,Šampon,49,Lična higijena
+269,Proteinski napitak,34,Pića
+269,Pirinač,22,Ostava
+269,Maslinovo ulje,24,Ostava
+270,Banana,1,Voće i povrće
+270,Granola,26,Ostava
+270,Med,27,Ostava
+270,Grčki jogurt,10,Mliječni proizvodi
+270,Kafa,30,Pića
+270,Avokado,4,Voće i povrće
+271,Tjestenina,23,Ostava
+271,Maslinovo ulje,24,Ostava
+271,Paradajz,6,Voće i povrće
+271,Mocarela,15,Mliječni proizvodi
+272,Borovnice,3,Voće i povrće
+272,Mlijeko,9,Mliječni proizvodi
+272,Ovsene pahuljice,29,Ostava
+272,Kikiriki puter,25,Ostava
+272,Proteinski napitak,34,Pića
+272,Jagode,2,Voće i povrće
+273,Banana,1,Voće i povrće
+273,Jabuke,5,Voće i povrće
+273,Grčki jogurt,10,Mliječni proizvodi
+274,Tjestenina,23,Ostava
+274,Ovsene pahuljice,29,Ostava
+274,Kafa,30,Pića
+274,Kikiriki puter,25,Ostava
+274,Proteinski napitak,34,Pića
+275,Limun,8,Voće i povrće
+275,Mlijeko,9,Mliječni proizvodi
+275,Pileća prsa,39,Meso i riba
+275,Smrznuto povrće,38,Smrznuto
+275,Tortilje,19,Pekara
+275,File lososa,42,Meso i riba
+275,Pirinač,22,Ostava
+276,Limun,8,Voće i povrće
+276,Grčki jogurt,10,Mliječni proizvodi
+276,Pileća prsa,39,Meso i riba
+276,Smrznuto povrće,38,Smrznuto
+276,Pirinač,22,Ostava
+277,Integralni hljeb,17,Pekara
+277,Med,27,Ostava
+278,Tjestenina,23,Ostava
+278,Crna čokolada,44,Grickalice
+278,Gazirana voda,32,Pića
+278,Čips,43,Grickalice
+278,Zeleni čaj,33,Pića
+279,Mlijeko,9,Mliječni proizvodi
+279,Limun,8,Voće i povrće
+279,Banana,1,Voće i povrće
+279,Crna čokolada,44,Grickalice
+280,Salsa sos,47,Grickalice
+280,Tortilje,19,Pekara
+280,Čedar sir,11,Mliječni proizvodi
+281,Borovnice,3,Voće i povrće
+281,Mlijeko,9,Mliječni proizvodi
+281,Ovsene pahuljice,29,Ostava
+281,Grčki jogurt,10,Mliječni proizvodi
+281,Kikiriki puter,25,Ostava
+281,Proteinski napitak,34,Pića
+281,Avokado,4,Voće i povrće
+281,Jaja,13,Mliječni proizvodi
+282,Pita hljeb,21,Pekara
+282,Tjestenina,23,Ostava
+282,Banana,1,Voće i povrće
+282,Kafa,30,Pića
+283,Banana,1,Voće i povrće
+283,Granola,26,Ostava
+283,Žitarice,28,Ostava
+283,Med,27,Ostava
+283,Grčki jogurt,10,Mliječni proizvodi
+283,Kafa,30,Pića
+283,Sok od pomorandže,31,Pića
+284,Crna čokolada,44,Grickalice
+284,Jabuke,5,Voće i povrće
+284,Čips,43,Grickalice
+284,Gazirana voda,32,Pića
+285,Tjestenina,23,Ostava
+285,Salsa sos,47,Grickalice
+285,Kafa,30,Pića
+285,Mocarela,15,Mliječni proizvodi
+285,Pileća prsa,39,Meso i riba
+285,Proteinski napitak,34,Pića
+285,Maslinovo ulje,24,Ostava
+285,Jaja,13,Mliječni proizvodi
+286,File lososa,42,Meso i riba
+286,Pirinač,22,Ostava
+286,Jagode,2,Voće i povrće
+286,Mocarela,15,Mliječni proizvodi
+287,Mlijeko,9,Mliječni proizvodi
+287,Kafa,30,Pića
+287,Krem sir,14,Mliječni proizvodi
+287,Pileća prsa,39,Meso i riba
+287,Đevreci,18,Pekara
+287,Čips,43,Grickalice
+287,Avokado,4,Voće i povrće
+288,Integralni hljeb,17,Pekara
+288,Mlijeko,9,Mliječni proizvodi
+288,Kafa,30,Pića
+288,Maslac,12,Mliječni proizvodi
+288,Jaja,13,Mliječni proizvodi
+289,Limun,8,Voće i povrće
+289,Pileća prsa,39,Meso i riba
+289,Smrznuto povrće,38,Smrznuto
+289,Dezodorans,51,Lična higijena
+289,Pirinač,22,Ostava
+290,Mlijeko,9,Mliječni proizvodi
+290,Integralni hljeb,17,Pekara
+290,Mješavina orašastih plodova,45,Grickalice
+290,Kafa,30,Pića
+291,Borovnice,3,Voće i povrće
+291,Ovsene pahuljice,29,Ostava
+291,Kafa,30,Pića
+291,Kikiriki puter,25,Ostava
+291,Jaja,13,Mliječni proizvodi
+292,Limun,8,Voće i povrće
+292,Banana,1,Voće i povrće
+292,Žitarice,28,Ostava
+292,Pasta za zube,48,Lična higijena
+292,Pileća prsa,39,Meso i riba
+292,Pirinač,22,Ostava
+293,Mlijeko,9,Mliječni proizvodi
+293,Jaja,13,Mliječni proizvodi
+294,Salsa sos,47,Grickalice
+294,Limun,8,Voće i povrće
+294,Čedar sir,11,Mliječni proizvodi
+295,Tjestenina,23,Ostava
+295,Mlijeko,9,Mliječni proizvodi
+295,Mljevena junetina,40,Meso i riba
+295,Kafa,30,Pića
+295,Krem sir,14,Mliječni proizvodi
+295,Sapun,50,Lična higijena
+296,Granola,26,Ostava
+296,Jabuke,5,Voće i povrće
+296,Krekeri,46,Grickalice
+296,Banana,1,Voće i povrće
+297,Limun,8,Voće i povrće
+297,Jabuke,5,Voće i povrće
+297,Spanać,7,Voće i povrće
+297,Sok od pomorandže,31,Pića
+298,Jabuke,5,Voće i povrće
+298,Salsa sos,47,Grickalice
+298,Čedar sir,11,Mliječni proizvodi
+298,Tortilje,19,Pekara
+298,Gazirana voda,32,Pića
+298,Jaja,13,Mliječni proizvodi
+299,Borovnice,3,Voće i povrće
+299,Paradajz,6,Voće i povrće
+299,Ovsene pahuljice,29,Ostava
+299,Kafa,30,Pića
+299,Kikiriki puter,25,Ostava
+299,Gazirana voda,32,Pića
+299,Proteinski napitak,34,Pića
+300,Ćureća prsa,41,Meso i riba
+300,Zeleni čaj,33,Pića
+300,Salsa sos,47,Grickalice
+300,Čedar sir,11,Mliječni proizvodi
+300,Kafa,30,Pića
+300,Tortilje,19,Pekara
+300,Kroasan,20,Pekara
+300,Avokado,4,Voće i povrće
+300,Jaja,13,Mliječni proizvodi
+300,Smrznuto bobičasto voće,36,Smrznuto
+301,Tjestenina,23,Ostava
+301,Paradajz,6,Voće i povrće
+301,Ovsene pahuljice,29,Ostava
+301,Mocarela,15,Mliječni proizvodi
+301,Krekeri,46,Grickalice
+302,Jabuke,5,Voće i povrće
+302,Integralni hljeb,17,Pekara
+302,Mlijeko,9,Mliječni proizvodi
+302,Gazirana voda,32,Pića
+302,Maslac,12,Mliječni proizvodi
+302,Jaja,13,Mliječni proizvodi
+303,Mlijeko,9,Mliječni proizvodi
+303,Krem sir,14,Mliječni proizvodi
+303,Krekeri,46,Grickalice
+303,Đevreci,18,Pekara
+304,Salsa sos,47,Grickalice
+304,Tortilje,19,Pekara
+304,Gazirana voda,32,Pića
+305,Banana,1,Voće i povrće
+305,Spanać,7,Voće i povrće
+305,Grčki jogurt,10,Mliječni proizvodi
+305,Kafa,30,Pića
+306,Crna čokolada,44,Grickalice
+306,Ovsene pahuljice,29,Ostava
+306,Tortilje,19,Pekara
+306,Gazirana voda,32,Pića
+306,Pirinač,22,Ostava
+306,Čips,43,Grickalice
+307,Mlijeko,9,Mliječni proizvodi
+307,Krem sir,14,Mliječni proizvodi
+307,Jaja,13,Mliječni proizvodi
+307,Kafa,30,Pića
+308,Limun,8,Voće i povrće
+308,Tjestenina,23,Ostava
+308,Paradajz,6,Voće i povrće
+308,Maslinovo ulje,24,Ostava
+308,Mocarela,15,Mliječni proizvodi
+308,Krekeri,46,Grickalice
+309,Salsa sos,47,Grickalice
+309,Tortilje,19,Pekara
+309,Avokado,4,Voće i povrće
+310,Limun,8,Voće i povrće
+310,Jabuke,5,Voće i povrće
+310,File lososa,42,Meso i riba
+310,Pirinač,22,Ostava
+310,Spanać,7,Voće i povrće
+311,Limun,8,Voće i povrće
+311,Pileća prsa,39,Meso i riba
+311,Smrznuto povrće,38,Smrznuto
+311,Dezodorans,51,Lična higijena
+311,Pirinač,22,Ostava
+311,Kefir,16,Mliječni proizvodi
+311,Zeleni čaj,33,Pića
+312,Limun,8,Voće i povrće
+312,Mljevena junetina,40,Meso i riba
+312,Kafa,30,Pića
+312,Pileća prsa,39,Meso i riba
+312,Smrznuto povrće,38,Smrznuto
+312,Pirinač,22,Ostava
+313,Kikiriki puter,25,Ostava
+313,Ovsene pahuljice,29,Ostava
+313,Maslac,12,Mliječni proizvodi
+313,Proteinski napitak,34,Pića
+314,Integralni hljeb,17,Pekara
+314,Mlijeko,9,Mliječni proizvodi
+314,Kafa,30,Pića
+314,Maslac,12,Mliječni proizvodi
+314,Krekeri,46,Grickalice
+314,Jaja,13,Mliječni proizvodi
+315,Đevreci,18,Pekara
+315,Kafa,30,Pića
+316,Banana,1,Voće i povrće
+316,Čedar sir,11,Mliječni proizvodi
+316,Tortilje,19,Pekara
+316,Pirinač,22,Ostava
+316,Maslinovo ulje,24,Ostava
+317,Borovnice,3,Voće i povrće
+317,Mljevena junetina,40,Meso i riba
+317,Crna čokolada,44,Grickalice
+317,Pileća prsa,39,Meso i riba
+317,Smrznuto povrće,38,Smrznuto
+317,Kefir,16,Mliječni proizvodi
+317,Jaja,13,Mliječni proizvodi
+318,Borovnice,3,Voće i povrće
+318,Mlijeko,9,Mliječni proizvodi
+318,Čedar sir,11,Mliječni proizvodi
+318,Ovsene pahuljice,29,Ostava
+318,Tortilje,19,Pekara
+318,Gazirana voda,32,Pića
+318,Avokado,4,Voće i povrće
+319,Crna čokolada,44,Grickalice
+319,Tjestenina,23,Ostava
+319,Paradajz,6,Voće i povrće
+319,Mocarela,15,Mliječni proizvodi
+320,Jabuke,5,Voće i povrće
+320,Čips,43,Grickalice
+320,Jagode,2,Voće i povrće
+321,Borovnice,3,Voće i povrće
+321,Granola,26,Ostava
+321,Žitarice,28,Ostava
+321,Ćureća prsa,41,Meso i riba
+321,Mlijeko,9,Mliječni proizvodi
+321,Ovsene pahuljice,29,Ostava
+321,Kikiriki puter,25,Ostava
+321,Proteinski napitak,34,Pića
+322,Jabuke,5,Voće i povrće
+322,Salsa sos,47,Grickalice
+322,Crna čokolada,44,Grickalice
+322,Čedar sir,11,Mliječni proizvodi
+322,Tortilje,19,Pekara
+322,Dezodorans,51,Lična higijena
+322,Avokado,4,Voće i povrće
+322,Spanać,7,Voće i povrće
+323,Limun,8,Voće i povrće
+323,Ćureća prsa,41,Meso i riba
+323,Mlijeko,9,Mliječni proizvodi
+323,Grčki jogurt,10,Mliječni proizvodi
+323,Pileća prsa,39,Meso i riba
+323,Tortilje,19,Pekara
+323,Kroasan,20,Pekara
+323,Pirinač,22,Ostava
+323,Jaja,13,Mliječni proizvodi
+324,Banana,1,Voće i povrće
+324,Jabuke,5,Voće i povrće
+324,Salsa sos,47,Grickalice
+324,Pasta za zube,48,Lična higijena
+324,Avokado,4,Voće i povrće
+325,Šampon,49,Lična higijena
+325,Kafa,30,Pića
+325,Tortilje,19,Pekara
+325,Avokado,4,Voće i povrće
+325,Smrznuto bobičasto voće,36,Smrznuto
+326,Limun,8,Voće i povrće
+326,Jabuke,5,Voće i povrće
+326,Mljevena junetina,40,Meso i riba
+326,File lososa,42,Meso i riba
+326,Pirinač,22,Ostava
+326,Spanać,7,Voće i povrće
+327,Tjestenina,23,Ostava
+327,Maslinovo ulje,24,Ostava
+327,Paradajz,6,Voće i povrće
+327,Mocarela,15,Mliječni proizvodi
+328,Salsa sos,47,Grickalice
+328,Mlijeko,9,Mliječni proizvodi
+328,Čedar sir,11,Mliječni proizvodi
+328,Tortilje,19,Pekara
+328,Kroasan,20,Pekara
+328,Sapun,50,Lična higijena
+328,Avokado,4,Voće i povrće
+329,Kikiriki puter,25,Ostava
+329,Borovnice,3,Voće i povrće
+329,Ovsene pahuljice,29,Ostava
+329,Mlijeko,9,Mliječni proizvodi
+330,Grčki jogurt,10,Mliječni proizvodi
+330,Kafa,30,Pića
+330,Sok od pomorandže,31,Pića
+330,Sapun,50,Lična higijena
+330,File lososa,42,Meso i riba
+330,Jaja,13,Mliječni proizvodi
+331,Banana,1,Voće i povrće
+331,Jabuke,5,Voće i povrće
+331,Mljevena junetina,40,Meso i riba
+331,Čedar sir,11,Mliječni proizvodi
+331,Tortilje,19,Pekara
+331,Jaja,13,Mliječni proizvodi
+332,Mlijeko,9,Mliječni proizvodi
+332,Krem sir,14,Mliječni proizvodi
+332,Đevreci,18,Pekara
+332,Jaja,13,Mliječni proizvodi
+333,Paradajz,6,Voće i povrće
+333,Maslinovo ulje,24,Ostava
+333,Mocarela,15,Mliječni proizvodi
+334,Granola,26,Ostava
+334,Jabuke,5,Voće i povrće
+334,Med,27,Ostava
+334,Grčki jogurt,10,Mliječni proizvodi
+334,Smrznuto povrće,38,Smrznuto
+334,File lososa,42,Meso i riba
+334,Maslinovo ulje,24,Ostava
+335,Integralni hljeb,17,Pekara
+335,Mlijeko,9,Mliječni proizvodi
+335,Čedar sir,11,Mliječni proizvodi
+335,Ovsene pahuljice,29,Ostava
+335,Mocarela,15,Mliječni proizvodi
+335,Maslac,12,Mliječni proizvodi
+336,Mlijeko,9,Mliječni proizvodi
+336,Integralni hljeb,17,Pekara
+336,Jaja,13,Mliječni proizvodi
+336,Maslac,12,Mliječni proizvodi
+337,Borovnice,3,Voće i povrće
+337,Jabuke,5,Voće i povrće
+337,Sladoled,37,Smrznuto
+337,Ovsene pahuljice,29,Ostava
+337,Grčki jogurt,10,Mliječni proizvodi
+337,Kikiriki puter,25,Ostava
+337,Proteinski napitak,34,Pića
+337,Avokado,4,Voće i povrće
+337,Jaja,13,Mliječni proizvodi
+338,Mlijeko,9,Mliječni proizvodi
+338,Krem sir,14,Mliječni proizvodi
+338,Kafa,30,Pića
+339,Tjestenina,23,Ostava
+339,Integralni hljeb,17,Pekara
+339,Salsa sos,47,Grickalice
+339,Crna čokolada,44,Grickalice
+339,Čedar sir,11,Mliječni proizvodi
+339,Maslinovo ulje,24,Ostava
+340,Banana,1,Voće i povrće
+340,Salsa sos,47,Grickalice
+340,Mlijeko,9,Mliječni proizvodi
+340,Čedar sir,11,Mliječni proizvodi
+340,Pileća prsa,39,Meso i riba
+340,Avokado,4,Voće i povrće
+341,Banana,1,Voće i povrće
+341,Mlijeko,9,Mliječni proizvodi
+341,Crna čokolada,44,Grickalice
+341,Sapun,50,Lična higijena
+341,File lososa,42,Meso i riba
+341,Jaja,13,Mliječni proizvodi
+342,Crna čokolada,44,Grickalice
+342,Pasta za zube,48,Lična higijena
+342,Sladoled,37,Smrznuto
+342,Šampon,49,Lična higijena
+342,Gazirana voda,32,Pića
+342,Mješavina orašastih plodova,45,Grickalice
+342,Čips,43,Grickalice
+343,Mlijeko,9,Mliječni proizvodi
+343,Banana,1,Voće i povrće
+343,Jabuke,5,Voće i povrće
+343,Integralni hljeb,17,Pekara
+344,Jabuke,5,Voće i povrće
+344,Integralni hljeb,17,Pekara
+344,Ćureća prsa,41,Meso i riba
+344,Žitarice,28,Ostava
+344,Čedar sir,11,Mliječni proizvodi
+344,Smrznuta pica,35,Smrznuto
+344,Jaja,13,Mliječni proizvodi
+345,Integralni hljeb,17,Pekara
+345,Ćureća prsa,41,Meso i riba
+345,Sladoled,37,Smrznuto
+345,Čedar sir,11,Mliječni proizvodi
+345,Kroasan,20,Pekara
+346,Banana,1,Voće i povrće
+346,Jabuke,5,Voće i povrće
+346,Granola,26,Ostava
+346,Salsa sos,47,Grickalice
+346,Čedar sir,11,Mliječni proizvodi
+346,Dezodorans,51,Lična higijena
+346,Pirinač,22,Ostava
+346,Smrznuto bobičasto voće,36,Smrznuto
+347,Banana,1,Voće i povrće
+347,Integralni hljeb,17,Pekara
+347,Ćureća prsa,41,Meso i riba
+347,Mlijeko,9,Mliječni proizvodi
+347,Čedar sir,11,Mliječni proizvodi
+347,Jaja,13,Mliječni proizvodi
+348,Limun,8,Voće i povrće
+348,Ćureća prsa,41,Meso i riba
+348,Pileća prsa,39,Meso i riba
+348,Smrznuto povrće,38,Smrznuto
+348,Pirinač,22,Ostava
+349,Borovnice,3,Voće i povrće
+349,Mlijeko,9,Mliječni proizvodi
+349,Crna čokolada,44,Grickalice
+349,Ovsene pahuljice,29,Ostava
+349,Kikiriki puter,25,Ostava
+350,Banana,1,Voće i povrće
+350,Grčki jogurt,10,Mliječni proizvodi
+350,Med,27,Ostava
+351,Granola,26,Ostava
+351,Banana,1,Voće i povrće
+351,Integralni hljeb,17,Pekara
+351,Sladoled,37,Smrznuto
+351,Maslac,12,Mliječni proizvodi
+351,Jaja,13,Mliječni proizvodi
+352,Limun,8,Voće i povrće
+352,Integralni hljeb,17,Pekara
+352,Mlijeko,9,Mliječni proizvodi
+352,Ovsene pahuljice,29,Ostava
+352,Kikiriki puter,25,Ostava
+352,Pileća prsa,39,Meso i riba
+352,Smrznuto povrće,38,Smrznuto
+352,Mješavina orašastih plodova,45,Grickalice
+352,Pirinač,22,Ostava
+353,Integralni hljeb,17,Pekara
+353,Ćureća prsa,41,Meso i riba
+353,Čedar sir,11,Mliječni proizvodi
+353,Mocarela,15,Mliječni proizvodi
+353,Dezodorans,51,Lična higijena
+354,Paradajz,6,Voće i povrće
+354,Jabuke,5,Voće i povrće
+354,Mocarela,15,Mliječni proizvodi
+354,Maslinovo ulje,24,Ostava
+354,Smrznuto bobičasto voće,36,Smrznuto
+355,Mlijeko,9,Mliječni proizvodi
+355,Krem sir,14,Mliječni proizvodi
+355,Integralni hljeb,17,Pekara
+355,Kafa,30,Pića
+356,Mlijeko,9,Mliječni proizvodi
+356,Tjestenina,23,Ostava
+356,Maslinovo ulje,24,Ostava
+356,Jaja,13,Mliječni proizvodi
+357,Limun,8,Voće i povrće
+357,Granola,26,Ostava
+357,Šampon,49,Lična higijena
+357,Mocarela,15,Mliječni proizvodi
+357,Đevreci,18,Pekara
+357,Pirinač,22,Ostava
+358,Integralni hljeb,17,Pekara
+358,Čedar sir,11,Mliječni proizvodi
+358,Ćureća prsa,41,Meso i riba
+358,Banana,1,Voće i povrće
+359,Limun,8,Voće i povrće
+359,Đevreci,18,Pekara
+359,File lososa,42,Meso i riba
+359,Pirinač,22,Ostava
+359,Spanać,7,Voće i povrće
+360,Mlijeko,9,Mliječni proizvodi
+360,Crna čokolada,44,Grickalice
+360,Sladoled,37,Smrznuto
+360,Ovsene pahuljice,29,Ostava
+360,Mocarela,15,Mliječni proizvodi
+360,Kikiriki puter,25,Ostava
+360,Proteinski napitak,34,Pića
+361,Jabuke,5,Voće i povrće
+361,Ćureća prsa,41,Meso i riba
+361,Mlijeko,9,Mliječni proizvodi
+361,Gazirana voda,32,Pića
+361,Jaja,13,Mliječni proizvodi
+362,Limun,8,Voće i povrće
+362,Ćureća prsa,41,Meso i riba
+362,Mlijeko,9,Mliječni proizvodi
+362,Kafa,30,Pića
+362,Sok od pomorandže,31,Pića
+362,File lososa,42,Meso i riba
+362,Pirinač,22,Ostava
+362,Spanać,7,Voće i povrće
+362,Jaja,13,Mliječni proizvodi
+363,Integralni hljeb,17,Pekara
+363,Mlijeko,9,Mliječni proizvodi
+363,Sladoled,37,Smrznuto
+363,Kafa,30,Pića
+363,Maslac,12,Mliječni proizvodi
+363,File lososa,42,Meso i riba
+363,Jaja,13,Mliječni proizvodi
+364,File lososa,42,Meso i riba
+364,Pirinač,22,Ostava
+364,Čedar sir,11,Mliječni proizvodi
+364,Limun,8,Voće i povrće
+365,Banana,1,Voće i povrće
+365,Granola,26,Ostava
+365,Salsa sos,47,Grickalice
+365,Čedar sir,11,Mliječni proizvodi
+365,Ovsene pahuljice,29,Ostava
+365,Tortilje,19,Pekara
+365,Đevreci,18,Pekara
+365,File lososa,42,Meso i riba
+366,Salsa sos,47,Grickalice
+366,Čedar sir,11,Mliječni proizvodi
+366,Avokado,4,Voće i povrće
+366,Mlijeko,9,Mliječni proizvodi
+367,Tjestenina,23,Ostava
+367,Jabuke,5,Voće i povrće
+367,Paradajz,6,Voće i povrće
+367,Mlijeko,9,Mliječni proizvodi
+367,Mljevena junetina,40,Meso i riba
+367,Grčki jogurt,10,Mliječni proizvodi
+367,Mocarela,15,Mliječni proizvodi
+368,Pita hljeb,21,Pekara
+368,Jabuke,5,Voće i povrće
+368,Mlijeko,9,Mliječni proizvodi
+368,Sok od pomorandže,31,Pića
+368,Maslac,12,Mliječni proizvodi
+368,Jaja,13,Mliječni proizvodi
+369,Žitarice,28,Ostava
+369,Ćureća prsa,41,Meso i riba
+369,Ovsene pahuljice,29,Ostava
+369,Kikiriki puter,25,Ostava
+369,Proteinski napitak,34,Pića
+369,Jaja,13,Mliječni proizvodi
+370,Limun,8,Voće i povrće
+370,Tjestenina,23,Ostava
+370,Jabuke,5,Voće i povrće
+370,File lososa,42,Meso i riba
+370,Spanać,7,Voće i povrće
+371,Mlijeko,9,Mliječni proizvodi
+371,Pileća prsa,39,Meso i riba
+371,Pirinač,22,Ostava
+372,Limun,8,Voće i povrće
+372,Banana,1,Voće i povrće
+372,Ćureća prsa,41,Meso i riba
+372,Proteinski napitak,34,Pića
+372,File lososa,42,Meso i riba
+372,Pirinač,22,Ostava
+372,Spanać,7,Voće i povrće
+372,Kefir,16,Mliječni proizvodi
+373,Integralni hljeb,17,Pekara
+373,Mljevena junetina,40,Meso i riba
+373,Čedar sir,11,Mliječni proizvodi
+373,Ovsene pahuljice,29,Ostava
+373,Đevreci,18,Pekara
+374,Banana,1,Voće i povrće
+374,Integralni hljeb,17,Pekara
+374,Ćureća prsa,41,Meso i riba
+374,Čedar sir,11,Mliječni proizvodi
+374,Kafa,30,Pića
+375,Tjestenina,23,Ostava
+375,Jabuke,5,Voće i povrće
+375,Paradajz,6,Voće i povrće
+375,Mocarela,15,Mliječni proizvodi
+375,Maslinovo ulje,24,Ostava
+376,Jabuke,5,Voće i povrće
+376,Kafa,30,Pića
+376,Kikiriki puter,25,Ostava
+376,Krem sir,14,Mliječni proizvodi
+376,Đevreci,18,Pekara
+377,Borovnice,3,Voće i povrće
+377,Banana,1,Voće i povrće
+377,Ćureća prsa,41,Meso i riba
+377,Čedar sir,11,Mliječni proizvodi
+377,Kikiriki puter,25,Ostava
+377,Proteinski napitak,34,Pića
+378,Granola,26,Ostava
+378,Ćureća prsa,41,Meso i riba
+378,Med,27,Ostava
+378,Grčki jogurt,10,Mliječni proizvodi
+378,Jaja,13,Mliječni proizvodi
+379,Banana,1,Voće i povrće
+379,Crna čokolada,44,Grickalice
+379,Grčki jogurt,10,Mliječni proizvodi
+379,Kafa,30,Pića
+379,Pileća prsa,39,Meso i riba
+379,Gazirana voda,32,Pića
+379,Mješavina orašastih plodova,45,Grickalice
+379,Čips,43,Grickalice
+379,Jaja,13,Mliječni proizvodi
+380,Salsa sos,47,Grickalice
+380,Čedar sir,11,Mliječni proizvodi
+380,Kafa,30,Pića
+380,Mješavina orašastih plodova,45,Grickalice
+380,Avokado,4,Voće i povrće
+381,Limun,8,Voće i povrće
+381,Tjestenina,23,Ostava
+381,Salsa sos,47,Grickalice
+381,Mlijeko,9,Mliječni proizvodi
+381,Spanać,7,Voće i povrće
+382,Limun,8,Voće i povrće
+382,Pileća prsa,39,Meso i riba
+382,Smrznuto povrće,38,Smrznuto
+382,Pirinač,22,Ostava
+382,Smrznuto bobičasto voće,36,Smrznuto
+383,Mlijeko,9,Mliječni proizvodi
+383,Krem sir,14,Mliječni proizvodi
+383,Đevreci,18,Pekara
+383,Kafa,30,Pića
+384,Pita hljeb,21,Pekara
+384,Jabuke,5,Voće i povrće
+384,Mljevena junetina,40,Meso i riba
+384,Čedar sir,11,Mliječni proizvodi
+384,Grčki jogurt,10,Mliječni proizvodi
+384,Tortilje,19,Pekara
+385,Borovnice,3,Voće i povrće
+385,Banana,1,Voće i povrće
+385,Crna čokolada,44,Grickalice
+385,Gazirana voda,32,Pića
+385,Čips,43,Grickalice
+385,Spanać,7,Voće i povrće
+385,Jaja,13,Mliječni proizvodi
+386,Jabuke,5,Voće i povrće
+386,Integralni hljeb,17,Pekara
+386,Ćureća prsa,41,Meso i riba
+386,Mlijeko,9,Mliječni proizvodi
+386,Čedar sir,11,Mliječni proizvodi
+386,File lososa,42,Meso i riba
+387,Kikiriki puter,25,Ostava
+387,Proteinski napitak,34,Pića
+388,Jabuke,5,Voće i povrće
+388,Integralni hljeb,17,Pekara
+388,Ćureća prsa,41,Meso i riba
+388,Čedar sir,11,Mliječni proizvodi
+388,Jaja,13,Mliječni proizvodi
+389,Čedar sir,11,Mliječni proizvodi
+389,Dezodorans,51,Lična higijena
+389,File lososa,42,Meso i riba
+389,Pirinač,22,Ostava
+389,Spanać,7,Voće i povrće
+390,Med,27,Ostava
+390,Mlijeko,9,Mliječni proizvodi
+390,Šampon,49,Lična higijena
+390,Kafa,30,Pića
+390,Krem sir,14,Mliječni proizvodi
+390,Đevreci,18,Pekara
+391,Granola,26,Ostava
+391,Banana,1,Voće i povrće
+391,Crna čokolada,44,Grickalice
+391,Ovsene pahuljice,29,Ostava
+391,Čips,43,Grickalice
+392,Granola,26,Ostava
+392,Jabuke,5,Voće i povrće
+392,Grčki jogurt,10,Mliječni proizvodi
+392,Zeleni čaj,33,Pića
+392,Smrznuto bobičasto voće,36,Smrznuto
+393,Limun,8,Voće i povrće
+393,Banana,1,Voće i povrće
+393,Paradajz,6,Voće i povrće
+393,Sladoled,37,Smrznuto
+393,File lososa,42,Meso i riba
+393,Pirinač,22,Ostava
+393,Spanać,7,Voće i povrće
+394,Crna čokolada,44,Grickalice
+394,Čips,43,Grickalice
+394,Gazirana voda,32,Pića
+395,Integralni hljeb,17,Pekara
+395,Jabuke,5,Voće i povrće
+395,Ćureća prsa,41,Meso i riba
+396,Mlijeko,9,Mliječni proizvodi
+396,Mješavina orašastih plodova,45,Grickalice
+396,Maslinovo ulje,24,Ostava
+396,Zeleni čaj,33,Pića
+397,Jaja,13,Mliječni proizvodi
+397,Tjestenina,23,Ostava
+397,Paradajz,6,Voće i povrće
+397,Mlijeko,9,Mliječni proizvodi
+398,Banana,1,Voće i povrće
+398,Jabuke,5,Voće i povrće
+398,Granola,26,Ostava
+398,Salsa sos,47,Grickalice
+398,Čedar sir,11,Mliječni proizvodi
+398,Kafa,30,Pića
+398,Tortilje,19,Pekara
+398,Gazirana voda,32,Pića
+398,File lososa,42,Meso i riba
+398,Avokado,4,Voće i povrće
+398,Jaja,13,Mliječni proizvodi
+399,Banana,1,Voće i povrće
+399,Jabuke,5,Voće i povrće
+399,Integralni hljeb,17,Pekara
+399,Ćureća prsa,41,Meso i riba
+399,Žitarice,28,Ostava
+399,Tjestenina,23,Ostava
+399,Čedar sir,11,Mliječni proizvodi
+399,Maslinovo ulje,24,Ostava
+400,Tjestenina,23,Ostava
+400,Jabuke,5,Voće i povrće
+400,Paradajz,6,Voće i povrće
+400,Mocarela,15,Mliječni proizvodi
+400,Maslinovo ulje,24,Ostava
+401,Tjestenina,23,Ostava
+401,Banana,1,Voće i povrće
+401,Paradajz,6,Voće i povrće
+401,Mlijeko,9,Mliječni proizvodi
+401,Pirinač,22,Ostava
+402,Mlijeko,9,Mliječni proizvodi
+402,Integralni hljeb,17,Pekara
+402,Mješavina orašastih plodova,45,Grickalice
+402,Jaja,13,Mliječni proizvodi
+403,Banana,1,Voće i povrće
+403,Med,27,Ostava
+403,Granola,26,Ostava
+404,Integralni hljeb,17,Pekara
+404,Mlijeko,9,Mliječni proizvodi
+404,Maslac,12,Mliječni proizvodi
+404,Spanać,7,Voće i povrće
+404,Krekeri,46,Grickalice
+404,Zeleni čaj,33,Pića
+405,Salsa sos,47,Grickalice
+405,Čedar sir,11,Mliječni proizvodi
+405,Kafa,30,Pića
+405,Tortilje,19,Pekara
+405,Gazirana voda,32,Pića
+405,Pirinač,22,Ostava
+405,Avokado,4,Voće i povrće
+406,Crna čokolada,44,Grickalice
+406,Čips,43,Grickalice
+407,Limun,8,Voće i povrće
+407,Jaja,13,Mliječni proizvodi
+408,Mlijeko,9,Mliječni proizvodi
+408,Ovsene pahuljice,29,Ostava
+408,Smrznuta pica,35,Smrznuto
+408,Gazirana voda,32,Pića
+408,Pirinač,22,Ostava
+408,Čips,43,Grickalice
+409,Tjestenina,23,Ostava
+409,Banana,1,Voće i povrće
+409,Paradajz,6,Voće i povrće
+409,Mocarela,15,Mliječni proizvodi
+409,File lososa,42,Meso i riba
+409,Maslinovo ulje,24,Ostava
+410,Banana,1,Voće i povrće
+410,Integralni hljeb,17,Pekara
+410,Med,27,Ostava
+410,Čedar sir,11,Mliječni proizvodi
+410,Ovsene pahuljice,29,Ostava
+410,Kroasan,20,Pekara
+411,Limun,8,Voće i povrće
+411,Crna čokolada,44,Grickalice
+411,Pileća prsa,39,Meso i riba
+411,Smrznuto povrće,38,Smrznuto
+411,Pirinač,22,Ostava
+412,Banana,1,Voće i povrće
+412,Granola,26,Ostava
+412,Med,27,Ostava
+412,Čedar sir,11,Mliječni proizvodi
+412,Grčki jogurt,10,Mliječni proizvodi
+413,Tjestenina,23,Ostava
+413,Ovsene pahuljice,29,Ostava
+413,Paradajz,6,Voće i povrće
+414,Jabuke,5,Voće i povrće
+414,Integralni hljeb,17,Pekara
+414,Ćureća prsa,41,Meso i riba
+414,Mlijeko,9,Mliječni proizvodi
+414,Pasta za zube,48,Lična higijena
+414,Sladoled,37,Smrznuto
+414,Čedar sir,11,Mliječni proizvodi
+414,Smrznuta pica,35,Smrznuto
+414,Pileća prsa,39,Meso i riba
+415,File lososa,42,Meso i riba
+415,Pirinač,22,Ostava
+415,Spanać,7,Voće i povrće
+415,Limun,8,Voće i povrće
+416,Jabuke,5,Voće i povrće
+416,Mljevena junetina,40,Meso i riba
+416,File lososa,42,Meso i riba
+416,Pirinač,22,Ostava
+416,Avokado,4,Voće i povrće
+417,Pita hljeb,21,Pekara
+417,Limun,8,Voće i povrće
+417,Med,27,Ostava
+417,Mlijeko,9,Mliječni proizvodi
+417,Ovsene pahuljice,29,Ostava
+417,Pirinač,22,Ostava
+417,Spanać,7,Voće i povrće
+418,Med,27,Ostava
+418,Banana,1,Voće i povrće
+418,Grčki jogurt,10,Mliječni proizvodi
+418,Granola,26,Ostava
+419,Borovnice,3,Voće i povrće
+419,Integralni hljeb,17,Pekara
+419,Mlijeko,9,Mliječni proizvodi
+419,Čedar sir,11,Mliječni proizvodi
+419,Sapun,50,Lična higijena
+419,Maslac,12,Mliječni proizvodi
+419,Jaja,13,Mliječni proizvodi
+420,Banana,1,Voće i povrće
+420,Ćureća prsa,41,Meso i riba
+420,Salsa sos,47,Grickalice
+420,Čedar sir,11,Mliječni proizvodi
+420,Tortilje,19,Pekara
+420,Maslac,12,Mliječni proizvodi
+421,Banana,1,Voće i povrće
+421,Krem sir,14,Mliječni proizvodi
+421,Smrznuto povrće,38,Smrznuto
+421,Kefir,16,Mliječni proizvodi
+421,Jaja,13,Mliječni proizvodi
+422,Borovnice,3,Voće i povrće
+422,Ovsene pahuljice,29,Ostava
+422,Grčki jogurt,10,Mliječni proizvodi
+422,Kikiriki puter,25,Ostava
+422,Proteinski napitak,34,Pića
+423,Banana,1,Voće i povrće
+423,Med,27,Ostava
+423,Čedar sir,11,Mliječni proizvodi
+423,Grčki jogurt,10,Mliječni proizvodi
+423,Kafa,30,Pića
+424,Pita hljeb,21,Pekara
+424,Banana,1,Voće i povrće
+424,Jabuke,5,Voće i povrće
+424,Pileća prsa,39,Meso i riba
+424,Smrznuto povrće,38,Smrznuto
+424,Pirinač,22,Ostava
+424,Maslinovo ulje,24,Ostava
+425,Banana,1,Voće i povrće
+425,Krem sir,14,Mliječni proizvodi
+425,Mješavina orašastih plodova,45,Grickalice
+425,Proteinski napitak,34,Pića
+425,Jaja,13,Mliječni proizvodi
+426,Tjestenina,23,Ostava
+426,Žitarice,28,Ostava
+426,Paradajz,6,Voće i povrće
+426,Mocarela,15,Mliječni proizvodi
+426,Pileća prsa,39,Meso i riba
+426,Maslinovo ulje,24,Ostava
+427,Salsa sos,47,Grickalice
+427,Čedar sir,11,Mliječni proizvodi
+427,Mocarela,15,Mliječni proizvodi
+427,Tortilje,19,Pekara
+427,Krekeri,46,Grickalice
+427,Jaja,13,Mliječni proizvodi
+428,Banana,1,Voće i povrće
+428,Grčki jogurt,10,Mliječni proizvodi
+428,Kafa,30,Pića
+428,Med,27,Ostava
+429,Tjestenina,23,Ostava
+429,Paradajz,6,Voće i povrće
+429,Mljevena junetina,40,Meso i riba
+429,Mocarela,15,Mliječni proizvodi
+429,Maslac,12,Mliječni proizvodi
+429,Jagode,2,Voće i povrće
+429,Maslinovo ulje,24,Ostava
+429,Jaja,13,Mliječni proizvodi
+430,Banana,1,Voće i povrće
+430,Mlijeko,9,Mliječni proizvodi
+430,Čedar sir,11,Mliječni proizvodi
+430,Kafa,30,Pića
+430,Dezodorans,51,Lična higijena
+430,Avokado,4,Voće i povrće
+430,Jaja,13,Mliječni proizvodi
+431,Tjestenina,23,Ostava
+431,Crna čokolada,44,Grickalice
+431,Kafa,30,Pića
+431,Dezodorans,51,Lična higijena
+431,Čips,43,Grickalice
+432,Pita hljeb,21,Pekara
+432,Integralni hljeb,17,Pekara
+432,Krekeri,46,Grickalice
+432,Jaja,13,Mliječni proizvodi
+433,Banana,1,Voće i povrće
+433,Grčki jogurt,10,Mliječni proizvodi
+433,Kafa,30,Pića
+433,Med,27,Ostava
+434,Paradajz,6,Voće i povrće
+434,Grčki jogurt,10,Mliječni proizvodi
+434,Mocarela,15,Mliječni proizvodi
+434,Sapun,50,Lična higijena
+434,Maslinovo ulje,24,Ostava
+435,Jabuke,5,Voće i povrće
+435,Jaja,13,Mliječni proizvodi
+435,Maslac,12,Mliječni proizvodi
+436,Pita hljeb,21,Pekara
+436,Jabuke,5,Voće i povrće
+436,Integralni hljeb,17,Pekara
+436,Jaja,13,Mliječni proizvodi
+437,Tjestenina,23,Ostava
+437,Banana,1,Voće i povrće
+437,Paradajz,6,Voće i povrće
+437,Mlijeko,9,Mliječni proizvodi
+437,Kafa,30,Pića
+437,Mocarela,15,Mliječni proizvodi
+437,Smrznuta pica,35,Smrznuto
+437,Krem sir,14,Mliječni proizvodi
+437,Spanać,7,Voće i povrće
+437,Maslinovo ulje,24,Ostava
+438,Limun,8,Voće i povrće
+438,Mlijeko,9,Mliječni proizvodi
+438,Jagode,2,Voće i povrće
+438,File lososa,42,Meso i riba
+438,Pirinač,22,Ostava
+438,Spanać,7,Voće i povrće
+439,Tjestenina,23,Ostava
+439,Mljevena junetina,40,Meso i riba
+439,Ovsene pahuljice,29,Ostava
+439,Kikiriki puter,25,Ostava
+439,Kroasan,20,Pekara
+439,Proteinski napitak,34,Pića
+440,Salsa sos,47,Grickalice
+440,Čedar sir,11,Mliječni proizvodi
+440,Kafa,30,Pića
+440,Kroasan,20,Pekara
+440,Avokado,4,Voće i povrće
+440,Spanać,7,Voće i povrće
+441,Kikiriki puter,25,Ostava
+441,Borovnice,3,Voće i povrće
+441,Gazirana voda,32,Pića
+441,Kafa,30,Pića
+442,Banana,1,Voće i povrće
+442,Grčki jogurt,10,Mliječni proizvodi
+442,Granola,26,Ostava
+443,Salsa sos,47,Grickalice
+443,Čedar sir,11,Mliječni proizvodi
+443,Kafa,30,Pića
+443,Tortilje,19,Pekara
+443,Avokado,4,Voće i povrće
+444,Limun,8,Voće i povrće
+444,Salsa sos,47,Grickalice
+444,Čedar sir,11,Mliječni proizvodi
+444,Kafa,30,Pića
+444,Pileća prsa,39,Meso i riba
+444,Tortilje,19,Pekara
+444,Smrznuto povrće,38,Smrznuto
+444,Gazirana voda,32,Pića
+445,Borovnice,3,Voće i povrće
+445,Ovsene pahuljice,29,Ostava
+445,Kikiriki puter,25,Ostava
+445,Gazirana voda,32,Pića
+445,Proteinski napitak,34,Pića
+445,File lososa,42,Meso i riba
+446,Banana,1,Voće i povrće
+446,Mlijeko,9,Mliječni proizvodi
+446,Mljevena junetina,40,Meso i riba
+446,Sladoled,37,Smrznuto
+446,Ovsene pahuljice,29,Ostava
+446,Kafa,30,Pića
+446,Jaja,13,Mliječni proizvodi
+447,Tjestenina,23,Ostava
+447,Mocarela,15,Mliječni proizvodi
+448,Limun,8,Voće i povrće
+448,Jabuke,5,Voće i povrće
+448,Ćureća prsa,41,Meso i riba
+448,Čedar sir,11,Mliječni proizvodi
+448,Kafa,30,Pića
+448,Tortilje,19,Pekara
+449,Banana,1,Voće i povrće
+449,Granola,26,Ostava
+449,Med,27,Ostava
+449,Grčki jogurt,10,Mliječni proizvodi
+449,Smrznuto bobičasto voće,36,Smrznuto
+450,Salsa sos,47,Grickalice
+450,Crna čokolada,44,Grickalice
+450,Kafa,30,Pića
+450,Čips,43,Grickalice
+450,Jaja,13,Mliječni proizvodi

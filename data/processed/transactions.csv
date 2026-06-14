@@ -1,0 +1,451 @@
+order_id,items
+1,Jabuke|Maslac|Jaja|Mlijeko|Mocarela|Integralni hljeb
+2,Limun|Pirinač|File lososa|Spanać|Mješavina orašastih plodova
+3,Jaja|Mlijeko|Čips|Gazirana voda
+4,Borovnice|Kikiriki puter|Proteinski napitak
+5,Kafa|Crna čokolada|Mješavina orašastih plodova
+6,Maslac|Jaja|Mlijeko|Integralni hljeb
+7,Grčki jogurt|Mlijeko|Mocarela|Maslinovo ulje|Integralni hljeb
+8,Kafa|Maslinovo ulje|Paradajz
+9,Maslac|Jaja|Mlijeko|Integralni hljeb
+10,Banana|Maslac|Jaja|Zeleni čaj|Mlijeko|Šampon|Integralni hljeb
+11,Đevreci|Banana|Pileća prsa|Kafa|Mlijeko|Pita hljeb|Gazirana voda
+12,Banana|Kafa|Grčki jogurt
+13,Krekeri|Limun|Pirinač|Spanać
+14,Jabuke|Banana|Pileća prsa|Kafa|Krekeri|Jaja|Smrznuto povrće|Mocarela|Pirinač
+15,Banana|Kafa|Dezodorans|Med|Sladoled|Kefir|Sok od pomorandže
+16,Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+17,Banana|Grčki jogurt|Med
+18,Krem sir|Jaja|Mlijeko|Sok od pomorandže|Kikiriki puter|Proteinski napitak|Gazirana voda
+19,Krekeri|Crna čokolada|Grčki jogurt|Čips|Gazirana voda
+20,Avokado|Mlijeko|Mocarela|Maslinovo ulje|Tjestenina
+21,Smrznuto povrće|Med|Limun|Mlijeko|Čips|Pirinač|File lososa|Spanać|Paradajz
+22,Jabuke|Čedar sir|Ćureća prsa
+23,Banana|Čedar sir|Med|Tortilje
+24,Mlijeko|Ovsene pahuljice|Kikiriki puter|Integralni hljeb
+25,Avokado|Maslac|Jaja|Paradajz
+26,Jabuke|Banana|Crna čokolada|Jaja|Limun|Čips|Mješavina orašastih plodova
+27,Đevreci|Banana|Kafa|Krem sir|Crna čokolada
+28,Jabuke|Med|Mocarela|Tjestenina|Paradajz
+29,Banana|Borovnice|Kafa|Med|Mocarela|Sok od pomorandže
+30,Mlijeko|Mocarela|Tjestenina|File lososa|Paradajz
+31,Banana|Jaja|Limun|File lososa
+32,Jabuke|Čedar sir|Ćureća prsa|Integralni hljeb
+33,Jaja|Limun|Čips|Spanać
+34,Pileća prsa|Smrznuto povrće|Mljevena junetina|Limun|Pirinač
+35,Jabuke|Čedar sir|Zeleni čaj|Ćureća prsa|Integralni hljeb
+36,Kafa|Crna čokolada|Kikiriki puter|Proteinski napitak
+37,Pileća prsa|Krekeri|Jaja|Smrznuto povrće|Limun|Pirinač
+38,Banana|Kafa|Crna čokolada|Čips|Gazirana voda|Mješavina orašastih plodova
+39,Banana|Zeleni čaj|Mljevena junetina|Pirinač|File lososa|Salsa sos|Spanać
+40,Đevreci|Kefir|Čips|Gazirana voda|Ćureća prsa
+41,Borovnice|Mlijeko|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+42,Banana|Crna čokolada|Sok od pomorandže|Tjestenina|Kikiriki puter|Čips|Gazirana voda
+43,Limun|Kikiriki puter|Gazirana voda|Jagode
+44,Čedar sir|Tortilje
+45,Maslac|Jaja|Mlijeko|Sok od pomorandže|Paradajz|Integralni hljeb
+46,Banana|Kafa|Jaja|Grčki jogurt|Med
+47,Jabuke|Čedar sir|Kafa|Ćureća prsa|Integralni hljeb
+48,Jabuke|Đevreci|Krem sir|Mlijeko|Spanać
+49,Banana|Smrznuto povrće|Med|Pirinač
+50,Borovnice|Žitarice|Kafa|Sok od pomorandže|Kikiriki puter|Sapun
+51,Jabuke|Ćureća prsa
+52,Jabuke|Ovsene pahuljice|Kikiriki puter|Paradajz
+53,Kafa|Kroasan|Maslinovo ulje|Tjestenina|Paradajz
+54,Čedar sir|Pita hljeb|Ćureća prsa|Integralni hljeb
+55,Maslac|Jaja
+56,Banana|Jaja|Sladoled|Mlijeko|Mocarela|Maslinovo ulje|Tjestenina|Spanać|Paradajz
+57,Jabuke|Pileća prsa|Smrznuto povrće|Limun|Pirinač
+58,Đevreci|Banana|Kafa|Kroasan|Mlijeko|Ovsene pahuljice|Kikiriki puter
+59,Jabuke|Čedar sir|Kefir|Integralni hljeb
+60,Đevreci|Kafa|Krem sir|Mlijeko
+61,Jabuke|Mocarela|Maslinovo ulje
+62,Banana|Smrznuta pica|Grčki jogurt|Med|Mlijeko|Ovsene pahuljice|Gazirana voda|Paradajz
+63,Jabuke|Banana|Borovnice|Čedar sir|Sladoled|Ćureća prsa|Integralni hljeb
+64,Kafa|Krem sir|Mlijeko|Pita hljeb|Čips
+65,Maslac|Jaja|Limun|Sapun|Integralni hljeb
+66,Crna čokolada|Jaja|Ovsene pahuljice|Šampon|Ćureća prsa
+67,Banana|Kroasan|Grčki jogurt|Med|Mlijeko
+68,Banana|Kafa|Krekeri|Zeleni čaj|Limun|File lososa|Spanać
+69,Jabuke|Banana|Pileća prsa|Smrznuto povrće|Limun|Pirinač
+70,Smrznuta pica|Smrznuto povrće|Grčki jogurt|Mlijeko|Ovsene pahuljice
+71,Borovnice|Ovsene pahuljice|Kikiriki puter|Pita hljeb|Proteinski napitak|Pasta za zube
+72,Borovnice|Kafa|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|Pirinač|Spanać
+73,Limun|Mlijeko|Pirinač|File lososa|Spanać|Paradajz
+74,Jaja|Limun|Mlijeko|File lososa|Spanać|Pasta za zube
+75,Kafa|Jaja|Mlijeko|Maslinovo ulje|Tjestenina|Integralni hljeb
+76,Crna čokolada|Jaja|Mlijeko|Čips|Gazirana voda
+77,Jabuke|Banana|Čedar sir|Kroasan|Smrznuto povrće|Tjestenina|Ćureća prsa|Integralni hljeb
+78,Crna čokolada|Jaja|Čips|Gazirana voda|Tortilje|Mješavina orašastih plodova
+79,Jaja|Granola|Grčki jogurt|Med|Mocarela|Sapun
+80,Jabuke|Čedar sir|Kafa|Integralni hljeb
+81,Smrznuto povrće|Zeleni čaj|Limun|Proteinski napitak|Pirinač
+82,Kafa|Limun|Pirinač|Šampon
+83,Kafa|Crna čokolada|Maslinovo ulje|Paradajz|Pasta za zube
+84,Pileća prsa|Limun|Mlijeko|File lososa
+85,Jabuke|Banana|Maslac|Jaja|Smrznuta pica|Mlijeko|Integralni hljeb
+86,Đevreci|Kafa|Krem sir|Mljevena junetina|Med|Mlijeko
+87,Banana|Granola|Grčki jogurt|Med
+88,Mlijeko|Gazirana voda
+89,Avokado|Čedar sir|Dezodorans|Salsa sos|Tortilje
+90,Jabuke|Čedar sir|Kafa|Smrznuto povrće|Mlijeko|Ćureća prsa
+91,Avokado|Banana|Čedar sir|Zeleni čaj|Mljevena junetina|Mlijeko|Mocarela|Salsa sos|Tortilje
+92,Banana|Granola|Med|Mlijeko
+93,Banana|Borovnice|Pileća prsa|Mlijeko|Ovsene pahuljice|Proteinski napitak|Tortilje
+94,Borovnice|Med|Ovsene pahuljice|Proteinski napitak
+95,Avokado|Čedar sir|Salsa sos
+96,Jabuke|Jaja|Mlijeko|Čips|Šampon|Integralni hljeb
+97,Čips|Spanać
+98,Avokado|Pileća prsa|Čips|Salsa sos|Jagode|Mješavina orašastih plodova
+99,Jabuke|Pileća prsa|Jaja|Pirinač
+100,Jabuke|Maslac|Jaja|Integralni hljeb
+101,Đevreci|Kafa|Krem sir|Mlijeko
+102,Jabuke|Avokado|Čedar sir|Krem sir|Mlijeko|Salsa sos|Sapun|Tortilje
+103,Jabuke|Đevreci|Krem sir|Granola|Mlijeko
+104,Banana|Čedar sir|Granola|Grčki jogurt|Mljevena junetina|Med
+105,Mocarela|Kikiriki puter|Pirinač
+106,Jabuke|Đevreci|Kafa|Krem sir|Mlijeko
+107,Đevreci|Banana|Kafa|Crna čokolada|Sladoled|Mlijeko|Ovsene pahuljice|File lososa
+108,Jabuke|Čedar sir|Ćureća prsa
+109,Borovnice|Pileća prsa|Dezodorans|Jaja|Smrznuto bobičasto voće|Smrznuto povrće|Limun|Pirinač|Pasta za zube
+110,Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+111,Pileća prsa|Crna čokolada|Limun|File lososa|Spanać
+112,Granola|Grčki jogurt|Med|Pirinač
+113,Dezodorans|Jaja|Mlijeko|Pirinač|File lososa|Integralni hljeb
+114,Đevreci|Kafa|Krem sir
+115,Avokado|Banana|Borovnice|Čedar sir|Jaja|Čips|Pirinač|Salsa sos|Sapun
+116,Čedar sir|Jaja|Ovsene pahuljice|Ćureća prsa|Integralni hljeb
+117,Jabuke|Čedar sir|Kafa|Ovsene pahuljice|Sapun|Tortilje|Ćureća prsa
+118,Kafa|Crna čokolada|Smrznuto bobičasto voće|Čips|Gazirana voda|Spanać
+119,Med|Mlijeko|Tjestenina|Pirinač|Spanać|Jagode
+120,Banana|Jaja|Granola|Grčki jogurt|Med|Mlijeko
+121,Banana|Kafa|Jaja|Smrznuto bobičasto voće|Granola|Med
+122,Jabuke|Banana|Čedar sir|Pileća prsa|Smrznuta pica|Jagode|Ćureća prsa|Integralni hljeb
+123,Jabuke|Limun|Proteinski napitak|Pirinač|File lososa|Spanać
+124,Jabuke|Limun|Pirinač|File lososa
+125,Avokado|Čedar sir|Mlijeko|Sok od pomorandže|Salsa sos|Tortilje|Mješavina orašastih plodova|Ćureća prsa
+126,Kafa|Krem sir|Smrznuta pica|Granola|Mlijeko|Sok od pomorandže|Integralni hljeb
+127,Maslac|Jaja|Granola|Grčki jogurt|Kikiriki puter|Pirinač
+128,Banana|Borovnice|Ovsene pahuljice|Pita hljeb|Proteinski napitak|Spanać
+129,Đevreci|Banana|Maslac|Žitarice|Dezodorans|Jaja|Mlijeko|Ćureća prsa|Integralni hljeb
+130,Banana|Jaja|Granola|Grčki jogurt
+131,Đevreci|Kafa|Krem sir
+132,Jabuke|Čedar sir|Mlijeko|Ćureća prsa|Integralni hljeb
+133,Jabuke|Kafa|Krekeri|Smrznuto povrće|Limun|Pirinač
+134,Krekeri|Mješavina orašastih plodova
+135,Jabuke|Đevreci|Banana|Krem sir|Jaja|Mljevena junetina|Mlijeko|Paradajz
+136,Jabuke|Pileća prsa|Crna čokolada|Jaja|Smrznuto povrće|Limun|Tjestenina|Proteinski napitak|Pirinač
+137,Jabuke|Đevreci|Kafa|Krem sir|Kroasan
+138,Đevreci|Kafa|Jaja|Mlijeko|Ćureća prsa
+139,Borovnice|Pileća prsa|Smrznuto povrće|Limun|Mlijeko|Pirinač|Jagode|Paradajz
+140,Jabuke|Banana|Čedar sir|Crna čokolada|Ćureća prsa|Integralni hljeb
+141,Crna čokolada|Tjestenina|Čips|Salsa sos|Gazirana voda
+142,Jabuke|Crna čokolada|Mljevena junetina|Kikiriki puter|Čips|Gazirana voda
+143,Kafa|Kroasan|Crna čokolada|Gazirana voda
+144,Banana|Smrznuta pica|Granola|Grčki jogurt|Med|Mlijeko|Tortilje
+145,Jaja|Mlijeko
+146,Crna čokolada|Jaja|Smrznuto bobičasto voće|Maslinovo ulje|Gazirana voda
+147,Đevreci|Banana|Kafa|Krem sir|Mljevena junetina|Mlijeko|Pita hljeb
+148,Kafa|Krem sir|Mlijeko
+149,Avokado|Čedar sir|Sladoled|Mocarela|Salsa sos|Tortilje
+150,Čedar sir|Jagode|Ćureća prsa|Integralni hljeb
+151,Jabuke|Borovnice|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+152,Mljevena junetina|Mocarela|Maslinovo ulje|Sok od pomorandže|Tjestenina
+153,Dezodorans|Smrznuto bobičasto voće|Mocarela|Tjestenina|Paradajz
+154,Jabuke|Pileća prsa|Kafa|Smrznuto povrće|Pirinač
+155,Jabuke|Avokado|Kefir|Čips|Salsa sos
+156,Jaja|Med|Limun|Pirinač|File lososa|Spanać
+157,Borovnice|Jaja|Ovsene pahuljice|Proteinski napitak
+158,Banana|Borovnice|Kafa|Krem sir
+159,Đevreci|Pileća prsa|Jaja|Limun|Pirinač
+160,Jabuke|Avokado|Žitarice|Čedar sir|Zeleni čaj|Pita hljeb|Salsa sos|Tortilje
+161,Maslac|Kroasan|Smrznuto povrće|Mlijeko|Integralni hljeb
+162,Jabuke|Banana|Čedar sir|Limun|Mješavina orašastih plodova|Ćureća prsa|Integralni hljeb
+163,Pileća prsa|Krem sir|Kefir|Limun|Čips|Pirinač|Šampon
+164,Jabuke|Banana|Čedar sir|Jaja|Smrznuta pica|Grčki jogurt|Pita hljeb|Integralni hljeb
+165,Avokado|Kafa|Crna čokolada|Jaja|Smrznuto bobičasto voće|Limun|Pirinač|File lososa|Spanać
+166,Pileća prsa|Kafa|Mlijeko|Pirinač
+167,Borovnice|Crna čokolada|Ovsene pahuljice|Kikiriki puter|Paradajz
+168,Kafa|Crna čokolada|Limun|Mlijeko|File lososa
+169,Jabuke|Banana|Mljevena junetina|Limun|Pirinač|File lososa|Sapun|Spanać|Jagode
+170,Mlijeko|Mocarela|Maslinovo ulje|Tjestenina|Šampon|Paradajz
+171,Banana|Granola|Čips
+172,Limun|Čips|File lososa|Spanać
+173,Banana|Krekeri|Crna čokolada|Grčki jogurt|Čips
+174,Banana|Smrznuta pica|Ovsene pahuljice|Proteinski napitak|Paradajz
+175,Banana|Mocarela|Maslinovo ulje|Tjestenina|Pirinač|Paradajz
+176,Banana|Granola|Pirinač
+177,Jabuke|Krem sir|Mocarela|Maslinovo ulje|Tjestenina|Pita hljeb|Šampon
+178,Banana|Pirinač|Salsa sos|Tortilje
+179,Čedar sir|Kafa|Mocarela|Maslinovo ulje|Tjestenina|Salsa sos
+180,Čedar sir|Kafa|Jaja|Salsa sos|Tortilje
+181,Banana|Granola|Med|Sok od pomorandže|Čips|Gazirana voda|Jagode
+182,Banana|Granola|Grčki jogurt|Med|Spanać
+183,Maslac|Jaja|Mlijeko|Mješavina orašastih plodova|Integralni hljeb
+184,Mlijeko|Mocarela|Tjestenina
+185,Jabuke|Đevreci|Borovnice|Kafa|Krem sir|Sok od pomorandže
+186,Jabuke|Čedar sir|Kroasan|Smrznuto povrće|Pirinač
+187,Avokado|Čedar sir|Jaja|Tjestenina|Spanać|Pasta za zube|Ćureća prsa
+188,Crna čokolada|Mocarela|Tjestenina|Čips|Gazirana voda
+189,Jabuke|Banana|Limun|Kikiriki puter|Pirinač|Spanać
+190,Đevreci|Kafa|Krem sir|Smrznuto bobičasto voće|Zeleni čaj|Mlijeko
+191,Kafa|Crna čokolada|Čips|Gazirana voda
+192,Jabuke|Đevreci|Kroasan|Med|Limun|Mlijeko|Pirinač
+193,Jabuke|Kafa|Mljevena junetina|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|Pirinač
+194,Avokado|Granola|Salsa sos|Tortilje
+195,Jabuke|Avokado|Maslac|Čedar sir|Jaja|Smrznuta pica|Smrznuto povrće|Salsa sos|Tortilje
+196,Kroasan|Jaja|Mlijeko|Pirinač|File lososa|Spanać|Ćureća prsa
+197,Borovnice|Dezodorans|Smrznuta pica|Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+198,Banana|Čedar sir|Kafa|Crna čokolada|Granola|File lososa|Tortilje
+199,Avokado|Čedar sir|Kafa|Crna čokolada|Salsa sos|Sapun
+200,Jabuke|Kroasan|Jaja|Pirinač|Ćureća prsa|Integralni hljeb
+201,Kafa|Jaja|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+202,Čedar sir|Jaja|Granola|Mlijeko|Salsa sos|Tortilje
+203,Đevreci|Kafa|Krekeri|Krem sir|Mlijeko|Šampon
+204,Maslac|Pileća prsa|Jaja|Mlijeko|Kikiriki puter
+205,Jabuke|Banana|Čedar sir|Pita hljeb|Ćureća prsa|Integralni hljeb
+206,Maslac|Jaja|Smrznuto bobičasto voće|Mlijeko|File lososa|Mješavina orašastih plodova|Integralni hljeb
+207,Đevreci|Banana|Kafa|Krem sir|Jaja|Zeleni čaj|Med|Mlijeko|File lososa|Gazirana voda
+208,Banana|Borovnice|Kikiriki puter|Proteinski napitak|Sapun
+209,Borovnice|Kikiriki puter|Proteinski napitak
+210,Borovnice|Kikiriki puter
+211,Krem sir|Dezodorans|Mlijeko|Ovsene pahuljice|Proteinski napitak
+212,Banana|Granola|Grčki jogurt|Med
+213,Mlijeko|Šampon
+214,Jabuke|Đevreci|Crna čokolada|Maslinovo ulje|Čips|Gazirana voda|Pasta za zube|Mješavina orašastih plodova
+215,Ovsene pahuljice|Kikiriki puter
+216,Kafa|Crna čokolada|Pirinač|File lososa|Šampon
+217,Banana|Grčki jogurt|Med|Mlijeko|File lososa
+218,Pileća prsa|Kafa|Smrznuto povrće|Limun|Salsa sos|Mješavina orašastih plodova
+219,Jabuke|Banana|Žitarice|Limun|Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+220,Đevreci|Banana|Kafa|Mlijeko|File lososa
+221,Đevreci|Kafa|Krem sir|Mlijeko|Spanać|Paradajz
+222,Đevreci|Pileća prsa|Kafa|Mlijeko|Salsa sos|Sapun|Tortilje
+223,Kafa|Granola|Grčki jogurt|Med|Gazirana voda
+224,Jabuke|Crna čokolada|Smrznuta pica|Med|Maslinovo ulje|Čips|Gazirana voda
+225,Banana|Kafa|Krekeri|Krem sir|Jaja|Zeleni čaj|Tortilje|Ćureća prsa
+226,Kafa|Crna čokolada|Jaja|Smrznuta pica|Mlijeko|Čips|Gazirana voda
+227,Jabuke|Avokado|Banana|Salsa sos|Tortilje
+228,Jabuke|Kafa|Crna čokolada|Jaja|Čips|Gazirana voda
+229,Đevreci|Kafa|Mlijeko
+230,Jabuke|Banana|Čedar sir|Granola|Grčki jogurt|Med|Maslinovo ulje|Integralni hljeb
+231,Banana|Maslac|Kafa|Jaja|Integralni hljeb
+232,Jabuke|Banana|Zeleni čaj|Med|Limun
+233,Banana|Kafa|Jaja|Maslinovo ulje
+234,Pileća prsa|Smrznuto povrće|Grčki jogurt|Limun|Pirinač
+235,Krem sir|Granola|Grčki jogurt|Med|Mlijeko|Spanać
+236,Banana|Kafa|Jaja|Maslinovo ulje|Spanać|Mješavina orašastih plodova
+237,Maslac|Kafa|Jaja|Granola|Mlijeko|Mješavina orašastih plodova|Integralni hljeb
+238,Avokado|Čedar sir|Kafa|Jaja|Smrznuta pica|Limun|Tjestenina|Salsa sos|Tortilje
+239,Grčki jogurt|Maslinovo ulje|Tjestenina|Paradajz
+240,Kafa|Kefir|Mlijeko|Mocarela|Maslinovo ulje|Spanać|Paradajz
+241,Jabuke|Kafa|Krem sir|Mlijeko|Jagode|Integralni hljeb
+242,Jabuke|Žitarice|Jaja|Granola|Mocarela|Salsa sos|Gazirana voda|Paradajz
+243,Banana|Jaja|Granola|Grčki jogurt|Med|Gazirana voda
+244,Limun|Pirinač|File lososa|Spanać
+245,Jabuke|Pileća prsa|Crna čokolada|Mocarela|Čips
+246,Jabuke|Đevreci|Granola
+247,Maslac|Limun
+248,Banana|Mocarela|Tjestenina|Gazirana voda
+249,Jaja|Limun|Pirinač|File lososa|Spanać
+250,Đevreci|Krem sir
+251,Avokado|Maslac|Čedar sir|Pita hljeb|File lososa|Salsa sos|Tortilje
+252,Jabuke|Mlijeko|Pirinač|File lososa
+253,Jabuke|Grčki jogurt|Pirinač|Pasta za zube|Ćureća prsa
+254,Banana|Krem sir|Jaja|Kefir|Mlijeko
+255,Maslac|Jaja|Smrznuta pica|Mlijeko|Kikiriki puter
+256,Jabuke|Kafa|Jaja|Spanać
+257,Avokado|Čedar sir|Mlijeko|Salsa sos|Tortilje
+258,Banana|Kroasan|Mlijeko|Čips|Tortilje|Integralni hljeb
+259,Banana|Jaja|Mlijeko|Mocarela|Maslinovo ulje|Tjestenina|Spanać|Jagode|Paradajz
+260,Jabuke|Maslac|Mocarela|Maslinovo ulje|Tjestenina|Kikiriki puter|Paradajz
+261,Jabuke|Avokado|Čedar sir|Jaja|Smrznuta pica|Med|Salsa sos|Tortilje
+262,Jabuke|Čedar sir|Granola|Paradajz|Ćureća prsa|Integralni hljeb
+263,Banana|Kafa|Jaja|Med|Mlijeko
+264,Đevreci|Kafa|Krem sir|Mlijeko
+265,Maslac|Jaja|Grčki jogurt|Med|Limun|Mlijeko|Integralni hljeb
+266,Banana|Kafa|Krem sir|Mlijeko|Kikiriki puter|File lososa|Integralni hljeb
+267,Avokado|Borovnice|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+268,Jabuke|Mlijeko|Kikiriki puter
+269,Limun|Maslinovo ulje|Proteinski napitak|Pirinač|Šampon
+270,Avokado|Banana|Kafa|Granola|Grčki jogurt|Med
+271,Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+272,Borovnice|Mlijeko|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|Jagode
+273,Jabuke|Banana|Grčki jogurt
+274,Kafa|Ovsene pahuljice|Tjestenina|Kikiriki puter|Proteinski napitak
+275,Pileća prsa|Smrznuto povrće|Limun|Mlijeko|Pirinač|File lososa|Tortilje
+276,Pileća prsa|Smrznuto povrće|Grčki jogurt|Limun|Pirinač
+277,Med|Integralni hljeb
+278,Crna čokolada|Zeleni čaj|Tjestenina|Čips|Gazirana voda
+279,Banana|Crna čokolada|Limun|Mlijeko
+280,Čedar sir|Salsa sos|Tortilje
+281,Avokado|Borovnice|Jaja|Grčki jogurt|Mlijeko|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+282,Banana|Kafa|Tjestenina|Pita hljeb
+283,Banana|Žitarice|Kafa|Granola|Grčki jogurt|Med|Sok od pomorandže
+284,Jabuke|Crna čokolada|Čips|Gazirana voda
+285,Pileća prsa|Kafa|Jaja|Mocarela|Maslinovo ulje|Tjestenina|Proteinski napitak|Salsa sos
+286,Mocarela|Pirinač|File lososa|Jagode
+287,Avokado|Đevreci|Pileća prsa|Kafa|Krem sir|Mlijeko|Čips
+288,Maslac|Kafa|Jaja|Mlijeko|Integralni hljeb
+289,Pileća prsa|Dezodorans|Smrznuto povrće|Limun|Pirinač
+290,Kafa|Mlijeko|Mješavina orašastih plodova|Integralni hljeb
+291,Borovnice|Kafa|Jaja|Ovsene pahuljice|Kikiriki puter
+292,Banana|Žitarice|Pileća prsa|Limun|Pirinač|Pasta za zube
+293,Jaja|Mlijeko
+294,Čedar sir|Limun|Salsa sos
+295,Kafa|Krem sir|Mljevena junetina|Mlijeko|Tjestenina|Sapun
+296,Jabuke|Banana|Krekeri|Granola
+297,Jabuke|Limun|Sok od pomorandže|Spanać
+298,Jabuke|Čedar sir|Jaja|Salsa sos|Gazirana voda|Tortilje
+299,Borovnice|Kafa|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|Gazirana voda|Paradajz
+300,Avokado|Čedar sir|Kafa|Kroasan|Jaja|Smrznuto bobičasto voće|Zeleni čaj|Salsa sos|Tortilje|Ćureća prsa
+301,Krekeri|Mocarela|Ovsene pahuljice|Tjestenina|Paradajz
+302,Jabuke|Maslac|Jaja|Mlijeko|Gazirana voda|Integralni hljeb
+303,Đevreci|Krekeri|Krem sir|Mlijeko
+304,Salsa sos|Gazirana voda|Tortilje
+305,Banana|Kafa|Grčki jogurt|Spanać
+306,Crna čokolada|Ovsene pahuljice|Čips|Pirinač|Gazirana voda|Tortilje
+307,Kafa|Krem sir|Jaja|Mlijeko
+308,Krekeri|Limun|Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+309,Avokado|Salsa sos|Tortilje
+310,Jabuke|Limun|Pirinač|File lososa|Spanać
+311,Pileća prsa|Dezodorans|Smrznuto povrće|Zeleni čaj|Kefir|Limun|Pirinač
+312,Pileća prsa|Kafa|Smrznuto povrće|Mljevena junetina|Limun|Pirinač
+313,Maslac|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+314,Maslac|Kafa|Krekeri|Jaja|Mlijeko|Integralni hljeb
+315,Đevreci|Kafa
+316,Banana|Čedar sir|Maslinovo ulje|Pirinač|Tortilje
+317,Borovnice|Pileća prsa|Crna čokolada|Jaja|Smrznuto povrće|Mljevena junetina|Kefir
+318,Avokado|Borovnice|Čedar sir|Mlijeko|Ovsene pahuljice|Gazirana voda|Tortilje
+319,Crna čokolada|Mocarela|Tjestenina|Paradajz
+320,Jabuke|Čips|Jagode
+321,Borovnice|Žitarice|Granola|Mlijeko|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|Ćureća prsa
+322,Jabuke|Avokado|Čedar sir|Crna čokolada|Dezodorans|Salsa sos|Spanać|Tortilje
+323,Pileća prsa|Kroasan|Jaja|Grčki jogurt|Limun|Mlijeko|Pirinač|Tortilje|Ćureća prsa
+324,Jabuke|Avokado|Banana|Salsa sos|Pasta za zube
+325,Avokado|Kafa|Smrznuto bobičasto voće|Šampon|Tortilje
+326,Jabuke|Mljevena junetina|Limun|Pirinač|File lososa|Spanać
+327,Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+328,Avokado|Čedar sir|Kroasan|Mlijeko|Salsa sos|Sapun|Tortilje
+329,Borovnice|Mlijeko|Ovsene pahuljice|Kikiriki puter
+330,Kafa|Jaja|Grčki jogurt|Sok od pomorandže|File lososa|Sapun
+331,Jabuke|Banana|Čedar sir|Jaja|Mljevena junetina|Tortilje
+332,Đevreci|Krem sir|Jaja|Mlijeko
+333,Mocarela|Maslinovo ulje|Paradajz
+334,Jabuke|Smrznuto povrće|Granola|Grčki jogurt|Med|Maslinovo ulje|File lososa
+335,Maslac|Čedar sir|Mlijeko|Mocarela|Ovsene pahuljice|Integralni hljeb
+336,Maslac|Jaja|Mlijeko|Integralni hljeb
+337,Jabuke|Avokado|Borovnice|Jaja|Grčki jogurt|Sladoled|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+338,Kafa|Krem sir|Mlijeko
+339,Čedar sir|Crna čokolada|Maslinovo ulje|Tjestenina|Salsa sos|Integralni hljeb
+340,Avokado|Banana|Čedar sir|Pileća prsa|Mlijeko|Salsa sos
+341,Banana|Crna čokolada|Jaja|Mlijeko|File lososa|Sapun
+342,Crna čokolada|Sladoled|Čips|Šampon|Gazirana voda|Pasta za zube|Mješavina orašastih plodova
+343,Jabuke|Banana|Mlijeko|Integralni hljeb
+344,Jabuke|Žitarice|Čedar sir|Jaja|Smrznuta pica|Ćureća prsa|Integralni hljeb
+345,Čedar sir|Kroasan|Sladoled|Ćureća prsa|Integralni hljeb
+346,Jabuke|Banana|Čedar sir|Dezodorans|Smrznuto bobičasto voće|Granola|Pirinač|Salsa sos
+347,Banana|Čedar sir|Jaja|Mlijeko|Ćureća prsa|Integralni hljeb
+348,Pileća prsa|Smrznuto povrće|Limun|Pirinač|Ćureća prsa
+349,Borovnice|Crna čokolada|Mlijeko|Ovsene pahuljice|Kikiriki puter
+350,Banana|Grčki jogurt|Med
+351,Banana|Maslac|Jaja|Granola|Sladoled|Integralni hljeb
+352,Pileća prsa|Smrznuto povrće|Limun|Mlijeko|Ovsene pahuljice|Kikiriki puter|Pirinač|Mješavina orašastih plodova|Integralni hljeb
+353,Čedar sir|Dezodorans|Mocarela|Ćureća prsa|Integralni hljeb
+354,Jabuke|Smrznuto bobičasto voće|Mocarela|Maslinovo ulje|Paradajz
+355,Kafa|Krem sir|Mlijeko|Integralni hljeb
+356,Jaja|Mlijeko|Maslinovo ulje|Tjestenina
+357,Đevreci|Granola|Limun|Mocarela|Pirinač|Šampon
+358,Banana|Čedar sir|Ćureća prsa|Integralni hljeb
+359,Đevreci|Limun|Pirinač|File lososa|Spanać
+360,Crna čokolada|Sladoled|Mlijeko|Mocarela|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+361,Jabuke|Jaja|Mlijeko|Gazirana voda|Ćureća prsa
+362,Kafa|Jaja|Limun|Mlijeko|Sok od pomorandže|Pirinač|File lososa|Spanać|Ćureća prsa
+363,Maslac|Kafa|Jaja|Sladoled|Mlijeko|File lososa|Integralni hljeb
+364,Čedar sir|Limun|Pirinač|File lososa
+365,Đevreci|Banana|Čedar sir|Granola|Ovsene pahuljice|File lososa|Salsa sos|Tortilje
+366,Avokado|Čedar sir|Mlijeko|Salsa sos
+367,Jabuke|Grčki jogurt|Mljevena junetina|Mlijeko|Mocarela|Tjestenina|Paradajz
+368,Jabuke|Maslac|Jaja|Mlijeko|Sok od pomorandže|Pita hljeb
+369,Žitarice|Jaja|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|Ćureća prsa
+370,Jabuke|Limun|Tjestenina|File lososa|Spanać
+371,Pileća prsa|Mlijeko|Pirinač
+372,Banana|Kefir|Limun|Proteinski napitak|Pirinač|File lososa|Spanać|Ćureća prsa
+373,Đevreci|Čedar sir|Mljevena junetina|Ovsene pahuljice|Integralni hljeb
+374,Banana|Čedar sir|Kafa|Ćureća prsa|Integralni hljeb
+375,Jabuke|Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+376,Jabuke|Đevreci|Kafa|Krem sir|Kikiriki puter
+377,Banana|Borovnice|Čedar sir|Kikiriki puter|Proteinski napitak|Ćureća prsa
+378,Jaja|Granola|Grčki jogurt|Med|Ćureća prsa
+379,Banana|Pileća prsa|Kafa|Crna čokolada|Jaja|Grčki jogurt|Čips|Gazirana voda|Mješavina orašastih plodova
+380,Avokado|Čedar sir|Kafa|Salsa sos|Mješavina orašastih plodova
+381,Limun|Mlijeko|Tjestenina|Salsa sos|Spanać
+382,Pileća prsa|Smrznuto bobičasto voće|Smrznuto povrće|Limun|Pirinač
+383,Đevreci|Kafa|Krem sir|Mlijeko
+384,Jabuke|Čedar sir|Grčki jogurt|Mljevena junetina|Pita hljeb|Tortilje
+385,Banana|Borovnice|Crna čokolada|Jaja|Čips|Gazirana voda|Spanać
+386,Jabuke|Čedar sir|Mlijeko|File lososa|Ćureća prsa|Integralni hljeb
+387,Kikiriki puter|Proteinski napitak
+388,Jabuke|Čedar sir|Jaja|Ćureća prsa|Integralni hljeb
+389,Čedar sir|Dezodorans|Pirinač|File lososa|Spanać
+390,Đevreci|Kafa|Krem sir|Med|Mlijeko|Šampon
+391,Banana|Crna čokolada|Granola|Ovsene pahuljice|Čips
+392,Jabuke|Smrznuto bobičasto voće|Granola|Grčki jogurt|Zeleni čaj
+393,Banana|Sladoled|Limun|Pirinač|File lososa|Spanać|Paradajz
+394,Crna čokolada|Čips|Gazirana voda
+395,Jabuke|Ćureća prsa|Integralni hljeb
+396,Zeleni čaj|Mlijeko|Maslinovo ulje|Mješavina orašastih plodova
+397,Jaja|Mlijeko|Tjestenina|Paradajz
+398,Jabuke|Avokado|Banana|Čedar sir|Kafa|Jaja|Granola|File lososa|Salsa sos|Gazirana voda|Tortilje
+399,Jabuke|Banana|Žitarice|Čedar sir|Maslinovo ulje|Tjestenina|Ćureća prsa|Integralni hljeb
+400,Jabuke|Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+401,Banana|Mlijeko|Tjestenina|Pirinač|Paradajz
+402,Jaja|Mlijeko|Mješavina orašastih plodova|Integralni hljeb
+403,Banana|Granola|Med
+404,Maslac|Krekeri|Zeleni čaj|Mlijeko|Spanać|Integralni hljeb
+405,Avokado|Čedar sir|Kafa|Pirinač|Salsa sos|Gazirana voda|Tortilje
+406,Crna čokolada|Čips
+407,Jaja|Limun
+408,Smrznuta pica|Mlijeko|Ovsene pahuljice|Čips|Pirinač|Gazirana voda
+409,Banana|Mocarela|Maslinovo ulje|Tjestenina|File lososa|Paradajz
+410,Banana|Čedar sir|Kroasan|Med|Ovsene pahuljice|Integralni hljeb
+411,Pileća prsa|Crna čokolada|Smrznuto povrće|Limun|Pirinač
+412,Banana|Čedar sir|Granola|Grčki jogurt|Med
+413,Ovsene pahuljice|Tjestenina|Paradajz
+414,Jabuke|Čedar sir|Pileća prsa|Smrznuta pica|Sladoled|Mlijeko|Pasta za zube|Ćureća prsa|Integralni hljeb
+415,Limun|Pirinač|File lososa|Spanać
+416,Jabuke|Avokado|Mljevena junetina|Pirinač|File lososa
+417,Med|Limun|Mlijeko|Ovsene pahuljice|Pita hljeb|Pirinač|Spanać
+418,Banana|Granola|Grčki jogurt|Med
+419,Borovnice|Maslac|Čedar sir|Jaja|Mlijeko|Sapun|Integralni hljeb
+420,Banana|Maslac|Čedar sir|Salsa sos|Tortilje|Ćureća prsa
+421,Banana|Krem sir|Jaja|Smrznuto povrće|Kefir
+422,Borovnice|Grčki jogurt|Ovsene pahuljice|Kikiriki puter|Proteinski napitak
+423,Banana|Čedar sir|Kafa|Grčki jogurt|Med
+424,Jabuke|Banana|Pileća prsa|Smrznuto povrće|Maslinovo ulje|Pita hljeb|Pirinač
+425,Banana|Krem sir|Jaja|Proteinski napitak|Mješavina orašastih plodova
+426,Žitarice|Pileća prsa|Mocarela|Maslinovo ulje|Tjestenina|Paradajz
+427,Čedar sir|Krekeri|Jaja|Mocarela|Salsa sos|Tortilje
+428,Banana|Kafa|Grčki jogurt|Med
+429,Maslac|Jaja|Mljevena junetina|Mocarela|Maslinovo ulje|Tjestenina|Jagode|Paradajz
+430,Avokado|Banana|Čedar sir|Kafa|Dezodorans|Jaja|Mlijeko
+431,Kafa|Crna čokolada|Dezodorans|Tjestenina|Čips
+432,Krekeri|Jaja|Pita hljeb|Integralni hljeb
+433,Banana|Kafa|Grčki jogurt|Med
+434,Grčki jogurt|Mocarela|Maslinovo ulje|Sapun|Paradajz
+435,Jabuke|Maslac|Jaja
+436,Jabuke|Jaja|Pita hljeb|Integralni hljeb
+437,Banana|Kafa|Krem sir|Smrznuta pica|Mlijeko|Mocarela|Maslinovo ulje|Tjestenina|Spanać|Paradajz
+438,Limun|Mlijeko|Pirinač|File lososa|Spanać|Jagode
+439,Kroasan|Mljevena junetina|Ovsene pahuljice|Tjestenina|Kikiriki puter|Proteinski napitak
+440,Avokado|Čedar sir|Kafa|Kroasan|Salsa sos|Spanać
+441,Borovnice|Kafa|Kikiriki puter|Gazirana voda
+442,Banana|Granola|Grčki jogurt
+443,Avokado|Čedar sir|Kafa|Salsa sos|Tortilje
+444,Čedar sir|Pileća prsa|Kafa|Smrznuto povrće|Limun|Salsa sos|Gazirana voda|Tortilje
+445,Borovnice|Ovsene pahuljice|Kikiriki puter|Proteinski napitak|File lososa|Gazirana voda
+446,Banana|Kafa|Jaja|Mljevena junetina|Sladoled|Mlijeko|Ovsene pahuljice
+447,Mocarela|Tjestenina
+448,Jabuke|Čedar sir|Kafa|Limun|Tortilje|Ćureća prsa
+449,Banana|Smrznuto bobičasto voće|Granola|Grčki jogurt|Med
+450,Kafa|Crna čokolada|Jaja|Čips|Salsa sos
